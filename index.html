@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Ticker Desk — Public Immutable Benchmark Ledger</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand-wrap">
+        <span class="brand-pill">AI TICKER DESK</span>
+        <span class="subtitle">Public Immutable Benchmark Ledger &amp; Primary Sources</span>
+      </div>
+      <div class="meta-pill" id="ledger-status-pill">Loading ledger…</div>
+    </header>
+
+    <section class="panel" id="standings-panel">
+      <div class="panel-head">
+        <h2>Season Standings (5-Session T+1 Open → T+5 Close)</h2>
+        <span class="tag" id="tie-rule-tag">tie_rule: gt_zero</span>
+      </div>
+      <div class="notice-banner" id="pending-banner" hidden></div>
+      <div class="seats-grid" id="seats-grid"></div>
+    </section>
+
+    <section class="panel" id="crypto-panel">
+      <div class="panel-head">
+        <h2>Cryptographic Verification &amp; Timestamp Proof</h2>
+        <span class="tag" id="episode-window-tag">—</span>
+      </div>
+      <div class="crypto-grid" id="crypto-grid"></div>
+      <p class="verify-cli">
+        In <code>data/episodes/<span id="cli-date">YYYY-MM-DD</span></code> run
+        <code>shasum -a 256 -c picks_commit.sha256</code> and, if attached,
+        <code>ots verify picks_commit.sha256.ots</code>.
+      </p>
+    </section>
+
+    <section class="panel" id="explorer-panel">
+      <div class="panel-head explorer-controls">
+        <h2>Daily Call Explorer &amp; Primary Source Audit</h2>
+        <div class="filters">
+          <label>Date <select id="date-select"></select></label>
+          <label>Seat
+            <select id="seat-select">
+              <option value="all">All Seats</option>
+              <option value="claude">Claude</option>
+              <option value="codex">Codex</option>
+              <option value="gemini">Gemini</option>
+              <option value="grok">Grok</option>
+            </select>
+          </label>
+          <label>Side
+            <select id="side-select">
+              <option value="all">All Sides</option>
+              <option value="bullish">Bullish</option>
+              <option value="bearish">Bearish</option>
+            </select>
+          </label>
+          <label>Status
+            <select id="status-select">
+              <option value="all">All Statuses</option>
+              <option value="pending">Pending</option>
+              <option value="settled">Settled</option>
+              <option value="void_ineligible">Voided (0 Weight)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Seat</th>
+              <th>Ticker</th>
+              <th>Side</th>
+              <th>Eligibility</th>
+              <th>Window</th>
+              <th>T+5 Result</th>
+              <th>Primary &amp; Cited Sources</th>
+            </tr>
+          </thead>
+          <tbody id="calls-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Research, model benchmarking, and entertainment only. Not financial advice. AI models can be wrong.</p>
+      <p id="file-cors-note" class="muted"></p>
+    </footer>
+  </div>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

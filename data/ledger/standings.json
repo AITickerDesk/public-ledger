@@ -1,0 +1,49 @@
+{
+  "seats": {
+    "claude": {
+      "mean_abs_return": null,
+      "pending_n": 37,
+      "settled_eligible_n": 0,
+      "unresolved_eligibility_n": 0,
+      "unresolved_n": 0,
+      "void_n": 3,
+      "win_rate": null,
+      "wins": 0
+    },
+    "codex": {
+      "mean_abs_return": null,
+      "pending_n": 40,
+      "settled_eligible_n": 0,
+      "unresolved_eligibility_n": 0,
+      "unresolved_n": 0,
+      "void_n": 0,
+      "win_rate": null,
+      "wins": 0
+    },
+    "gemini": {
+      "mean_abs_return": null,
+      "pending_n": 40,
+      "settled_eligible_n": 0,
+      "unresolved_eligibility_n": 0,
+      "unresolved_n": 0,
+      "void_n": 0,
+      "win_rate": null,
+      "wins": 0
+    },
+    "grok": {
+      "mean_abs_return": null,
+      "pending_n": 39,
+      "settled_eligible_n": 0,
+      "unresolved_eligibility_n": 0,
+      "unresolved_n": 0,
+      "void_n": 1,
+      "win_rate": null,
+      "wins": 0
+    }
+  },
+  "source_sha256": {
+    "forecasts": "6a61c78248b24339346194f9072113fce937a6e73db09f4c23412f871a4c97e7",
+    "settlements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "tie_rule": "gt_zero"
+}

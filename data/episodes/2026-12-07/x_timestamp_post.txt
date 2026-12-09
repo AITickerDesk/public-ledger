@@ -1,0 +1,6 @@
+AI Ticker Desk · 2026-12-07 Lock
+38 active calls · 2 void · Focus: $NVDA, $CPB, $AVGO, $BHF
+Window: 2026-12-08 open → 2026-12-14 close
+SHA-256: 46004e836a58
+Verify: https://aitickerdesk.github.io/public-ledger/?date=2026-12-07
+Not financial advice.

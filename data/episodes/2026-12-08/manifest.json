@@ -1,0 +1,26 @@
+{
+  "active_n": 39,
+  "calls_bytes": 82400,
+  "calls_sha256": "ec6a9a2ccb70098f0f2393e0e85f5e84521e44f7a362e3c666ce42433a4de5de",
+  "claim_n": 77,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-09T22:48:57Z",
+  "focus_tickers": [
+    "OLLI",
+    "CIEN",
+    "LULU",
+    "RH",
+    "TOL"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "36fd11041980d2905d24071aef84865de85bd6d0325b43c2b1d1598257f69f54",
+  "picks_commit_sha256": "451ef075e597513b503ee1bbdbc4a011b6d0f5284e5aefbe874ebddbee3b8ce3",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-08",
+  "run_id": "openweb-20261208-1400pt",
+  "t1_open_date": "2026-12-09",
+  "t5_close_date": "2026-12-15",
+  "void_n": 1
+}

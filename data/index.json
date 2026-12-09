@@ -1,0 +1,155 @@
+{
+  "base_url": "https://aitickerdesk.github.io/public-ledger",
+  "brand": "AI Ticker Desk",
+  "dates": [
+    {
+      "active_n": 40,
+      "calls_sha256": "ff3c49c5d8014861c1aa4dda57c0070d1a5411158a7425bcbc1c76a3b102d7db",
+      "claim_n": 78,
+      "focus_tickers": [
+        "LULU",
+        "MU",
+        "TOL",
+        "ADBE",
+        "AVAV"
+      ],
+      "ots_proof_file": "picks_commit.sha256.ots",
+      "ots_status": "preserved",
+      "ots_target": "picks_commit.sha256",
+      "pack_sha256": "995b7384b3e596aeedbd50d7ea5f0331494423d73c52e9227209a5000bdbea44",
+      "picks_commit_sha256": "f6991bbcbf9e7812b39fe1d4e4a0731aa372542dd68676d64e1ca4dd11ae7526",
+      "rules_version": "v2.1",
+      "run_date": "2026-12-09",
+      "run_id": "openweb-20261209-1400pt",
+      "t1_open_date": "2026-12-10",
+      "t5_close_date": "2026-12-16",
+      "void_n": 0
+    },
+    {
+      "active_n": 39,
+      "calls_sha256": "ec6a9a2ccb70098f0f2393e0e85f5e84521e44f7a362e3c666ce42433a4de5de",
+      "claim_n": 77,
+      "focus_tickers": [
+        "OLLI",
+        "CIEN",
+        "LULU",
+        "RH",
+        "TOL"
+      ],
+      "ots_proof_file": "picks_commit.sha256.ots",
+      "ots_status": "preserved",
+      "ots_target": "picks_commit.sha256",
+      "pack_sha256": "36fd11041980d2905d24071aef84865de85bd6d0325b43c2b1d1598257f69f54",
+      "picks_commit_sha256": "451ef075e597513b503ee1bbdbc4a011b6d0f5284e5aefbe874ebddbee3b8ce3",
+      "rules_version": "v2.1",
+      "run_date": "2026-12-08",
+      "run_id": "openweb-20261208-1400pt",
+      "t1_open_date": "2026-12-09",
+      "t5_close_date": "2026-12-15",
+      "void_n": 1
+    },
+    {
+      "active_n": 38,
+      "calls_sha256": "c9df91ca5264e9a2b89644372000451015ffed2bbf43c7d7a02a8a98f235d7da",
+      "claim_n": 77,
+      "focus_tickers": [
+        "NVDA",
+        "CPB",
+        "AVGO",
+        "BHF",
+        "COST"
+      ],
+      "ots_proof_file": "picks_commit.sha256.ots",
+      "ots_status": "preserved",
+      "ots_target": "picks_commit.sha256",
+      "pack_sha256": "25d3108d54a5129118272ff12ccca11a2092633b54ccbc0049cae40719994fa9",
+      "picks_commit_sha256": "46004e836a585992460432a05e1bae1d55888f6ad2f906d7f6e12d659fde0af1",
+      "rules_version": "v2",
+      "run_date": "2026-12-07",
+      "run_id": "openweb-20261207-1400pt",
+      "t1_open_date": "2026-12-08",
+      "t5_close_date": "2026-12-14",
+      "void_n": 2
+    },
+    {
+      "active_n": 39,
+      "calls_sha256": "8adbd1e1d313419d64b9b9cb9a95a69f75ccbecf2d4de7ff05fc76ea26620a59",
+      "claim_n": 74,
+      "focus_tickers": [
+        "CRWV",
+        "S",
+        "ULTA",
+        "COST",
+        "FRHC"
+      ],
+      "ots_proof_file": "picks_commit.sha256.ots",
+      "ots_status": "preserved",
+      "ots_target": "picks_commit.sha256",
+      "pack_sha256": "530b2bb6f1ebc9e9d7055297ff325359b60615a357c95bd72c242336040f78e7",
+      "picks_commit_sha256": "89caa0496f4ef3a5c203f749ce84f362a245db614d899fb92883c7ca463a2dc7",
+      "rules_version": "v2",
+      "run_date": "2026-12-04",
+      "run_id": "openweb-20261204-1400pt",
+      "t1_open_date": "2026-12-07",
+      "t5_close_date": "2026-12-11",
+      "void_n": 1
+    }
+  ],
+  "disclosure": "Not financial advice.",
+  "generated_at_utc": "2026-12-09T22:48:57Z",
+  "ledger_sha256": {
+    "forecasts": "6a61c78248b24339346194f9072113fce937a6e73db09f4c23412f871a4c97e7",
+    "settlements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "standings": "3ce9d9a5d4bf2b3bffaddca64f4b8f558bd658985d42d53cc0bfa8a4fd455951"
+  },
+  "standings": {
+    "seats": {
+      "claude": {
+        "mean_abs_return": null,
+        "pending_n": 37,
+        "settled_eligible_n": 0,
+        "unresolved_eligibility_n": 0,
+        "unresolved_n": 0,
+        "void_n": 3,
+        "win_rate": null,
+        "wins": 0
+      },
+      "codex": {
+        "mean_abs_return": null,
+        "pending_n": 40,
+        "settled_eligible_n": 0,
+        "unresolved_eligibility_n": 0,
+        "unresolved_n": 0,
+        "void_n": 0,
+        "win_rate": null,
+        "wins": 0
+      },
+      "gemini": {
+        "mean_abs_return": null,
+        "pending_n": 40,
+        "settled_eligible_n": 0,
+        "unresolved_eligibility_n": 0,
+        "unresolved_n": 0,
+        "void_n": 0,
+        "win_rate": null,
+        "wins": 0
+      },
+      "grok": {
+        "mean_abs_return": null,
+        "pending_n": 39,
+        "settled_eligible_n": 0,
+        "unresolved_eligibility_n": 0,
+        "unresolved_n": 0,
+        "void_n": 1,
+        "win_rate": null,
+        "wins": 0
+      }
+    },
+    "source_sha256": {
+      "forecasts": "6a61c78248b24339346194f9072113fce937a6e73db09f4c23412f871a4c97e7",
+      "settlements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tie_rule": "gt_zero"
+  },
+  "tie_rule": "gt_zero"
+}

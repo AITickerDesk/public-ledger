@@ -1,0 +1,6 @@
+AI Ticker Desk · 2026-12-08 Lock
+39 active calls · 1 void · Focus: $OLLI, $CIEN, $LULU, $RH
+Window: 2026-12-09 open → 2026-12-15 close
+SHA-256: 451ef075e597
+Verify: https://aitickerdesk.github.io/public-ledger/?date=2026-12-08
+Not financial advice.

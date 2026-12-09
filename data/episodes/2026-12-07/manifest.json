@@ -1,0 +1,26 @@
+{
+  "active_n": 38,
+  "calls_bytes": 82510,
+  "calls_sha256": "c9df91ca5264e9a2b89644372000451015ffed2bbf43c7d7a02a8a98f235d7da",
+  "claim_n": 77,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-09T22:48:57Z",
+  "focus_tickers": [
+    "NVDA",
+    "CPB",
+    "AVGO",
+    "BHF",
+    "COST"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "25d3108d54a5129118272ff12ccca11a2092633b54ccbc0049cae40719994fa9",
+  "picks_commit_sha256": "46004e836a585992460432a05e1bae1d55888f6ad2f906d7f6e12d659fde0af1",
+  "rules_version": "v2",
+  "run_date": "2026-12-07",
+  "run_id": "openweb-20261207-1400pt",
+  "t1_open_date": "2026-12-08",
+  "t5_close_date": "2026-12-14",
+  "void_n": 2
+}

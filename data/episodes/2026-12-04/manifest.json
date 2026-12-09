@@ -1,0 +1,26 @@
+{
+  "active_n": 39,
+  "calls_bytes": 78287,
+  "calls_sha256": "8adbd1e1d313419d64b9b9cb9a95a69f75ccbecf2d4de7ff05fc76ea26620a59",
+  "claim_n": 74,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-09T22:48:57Z",
+  "focus_tickers": [
+    "CRWV",
+    "S",
+    "ULTA",
+    "COST",
+    "FRHC"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "530b2bb6f1ebc9e9d7055297ff325359b60615a357c95bd72c242336040f78e7",
+  "picks_commit_sha256": "89caa0496f4ef3a5c203f749ce84f362a245db614d899fb92883c7ca463a2dc7",
+  "rules_version": "v2",
+  "run_date": "2026-12-04",
+  "run_id": "openweb-20261204-1400pt",
+  "t1_open_date": "2026-12-07",
+  "t5_close_date": "2026-12-11",
+  "void_n": 1
+}

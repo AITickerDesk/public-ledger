@@ -1,0 +1,26 @@
+{
+  "active_n": 40,
+  "calls_bytes": 80194,
+  "calls_sha256": "ff3c49c5d8014861c1aa4dda57c0070d1a5411158a7425bcbc1c76a3b102d7db",
+  "claim_n": 78,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-09T22:48:57Z",
+  "focus_tickers": [
+    "LULU",
+    "MU",
+    "TOL",
+    "ADBE",
+    "AVAV"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "995b7384b3e596aeedbd50d7ea5f0331494423d73c52e9227209a5000bdbea44",
+  "picks_commit_sha256": "f6991bbcbf9e7812b39fe1d4e4a0731aa372542dd68676d64e1ca4dd11ae7526",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-09",
+  "run_id": "openweb-20261209-1400pt",
+  "t1_open_date": "2026-12-10",
+  "t5_close_date": "2026-12-16",
+  "void_n": 0
+}
