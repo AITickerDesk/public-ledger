@@ -1,0 +1,6 @@
+AI Ticker Desk · 2026-12-10 Lock
+40 active calls · 0 void · Focus: $ADBE, $AVGO, $BIRK, $LEN
+Window: 2026-12-11 open → 2026-12-17 close
+SHA-256: e2fea525a5ac
+Verify: https://aitickerdesk.github.io/public-ledger/?date=2026-12-10
+Not financial advice.

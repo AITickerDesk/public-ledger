@@ -1,0 +1,26 @@
+{
+  "active_n": 40,
+  "calls_bytes": 80672,
+  "calls_sha256": "8e8209f2f552652d0791942a436cd8616f187a4a1b6fd5a4c8e158ced1ab9fc9",
+  "claim_n": 78,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-10T23:43:34Z",
+  "focus_tickers": [
+    "ADBE",
+    "AVGO",
+    "BIRK",
+    "LEN",
+    "MU"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "43e9392829b1bf0a752a4574b13c8d8b269d2f40414a8de83e8398f001253d62",
+  "picks_commit_sha256": "e2fea525a5acc3bbd19ba77a6f38d5ef9e33c1893b10a5427e5941d22e9a1f69",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-10",
+  "run_id": "openweb-20261210-1400pt",
+  "t1_open_date": "2026-12-11",
+  "t5_close_date": "2026-12-17",
+  "void_n": 0
+}
