@@ -1,6 +1,11 @@
 (function () {
   const SEAT_ORDER = ["claude", "codex", "gemini", "grok"];
+  const SEAT_LABELS = {claude: "Claude", codex: "GPT", gemini: "Gemini", grok: "Grok"};
   let currentEpisode = null;
+
+  function seatLabel(seat) {
+    return SEAT_LABELS[seat];
+  }
 
   function esc(val) {
     return String(val ?? "").replace(/[&<>\"']/g, (c) => ({
@@ -37,7 +42,7 @@
       const meanRet = settled > 0 ? fmtPct(s.mean_abs_return) : "Pending T+5";
       return `
         <div class="seat-card seat-${esc(seat)}">
-          <div class="seat-title"><span>${esc(seat)}</span><span>${settled} settled</span></div>
+          <div class="seat-title"><span>${esc(seatLabel(seat))}</span><span>${settled} settled</span></div>
           <div class="seat-metric">${esc(winRate)}</div>
           <div class="seat-sub">Mean 5D Return: ${esc(meanRet)} · Pending: ${esc(s.pending_n || 0)} · Voided: ${esc(s.void_n || 0)}</div>
         </div>
@@ -101,7 +106,7 @@
 
       return `
         <tr>
-          <td><strong>${esc(c.seat_id)}</strong></td>
+          <td><strong>${esc(seatLabel(c.seat_id))}</strong></td>
           <td><strong>${esc(c.ticker)}</strong></td>
           <td><span class="badge ${sideCls}">${esc(c.side)}</span></td>
           <td>${eligBadge}</td>
