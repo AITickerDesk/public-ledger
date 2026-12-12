@@ -4,6 +4,29 @@
   "dates": [
     {
       "active_n": 40,
+      "calls_sha256": "5ebbc32eb12b709470496e00df8c649d32b24ecb0539c20db21bdb09b402ef47",
+      "claim_n": 70,
+      "focus_tickers": [
+        "ORCL",
+        "MU",
+        "AVGO",
+        "BIRK",
+        "DAL"
+      ],
+      "ots_proof_file": "picks_commit.sha256.ots",
+      "ots_status": "preserved",
+      "ots_target": "picks_commit.sha256",
+      "pack_sha256": "737c9d1cb18ac1c9c8d4a3ffcd01a7f5132ae23b8b096b4ea155510ca69416f7",
+      "picks_commit_sha256": "c2ef11be24bd5a40f834901952b1b5b2d96f7e84581aea95c46344617fd60ccf",
+      "rules_version": "v2.1",
+      "run_date": "2026-12-11",
+      "run_id": "openweb-20261211-1400pt",
+      "t1_open_date": "2026-12-14",
+      "t5_close_date": "2026-12-18",
+      "void_n": 0
+    },
+    {
+      "active_n": 40,
       "calls_sha256": "8e8209f2f552652d0791942a436cd8616f187a4a1b6fd5a4c8e158ced1ab9fc9",
       "claim_n": 78,
       "focus_tickers": [
@@ -119,17 +142,17 @@
     }
   ],
   "disclosure": "Not financial advice.",
-  "generated_at_utc": "2026-12-11T22:40:05Z",
+  "generated_at_utc": "2026-12-12T00:31:25Z",
   "ledger_sha256": {
-    "forecasts": "e81da9ec6b0e2d658c3b4d947e941f4842fdb64762eb96f7dd7bc5cb12745d32",
+    "forecasts": "c7a96554121d70ea7deb84bae83dc96dc3fb9a166b856affc7fd93ed58f6048e",
     "settlements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "standings": "fe12459a5414941dadc8f046fe05ae40d365716e014777732badfa39fd04e4e0"
+    "standings": "f7f258b1cc2fecd34a08afbefc51555ff1b3cd814135290712b5f3849dff0a1f"
   },
   "standings": {
     "seats": {
       "claude": {
         "mean_abs_return": null,
-        "pending_n": 47,
+        "pending_n": 57,
         "settled_eligible_n": 0,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
@@ -139,7 +162,7 @@
       },
       "codex": {
         "mean_abs_return": null,
-        "pending_n": 50,
+        "pending_n": 60,
         "settled_eligible_n": 0,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
@@ -149,7 +172,7 @@
       },
       "gemini": {
         "mean_abs_return": null,
-        "pending_n": 50,
+        "pending_n": 60,
         "settled_eligible_n": 0,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
@@ -159,7 +182,7 @@
       },
       "grok": {
         "mean_abs_return": null,
-        "pending_n": 49,
+        "pending_n": 59,
         "settled_eligible_n": 0,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
@@ -169,7 +192,7 @@
       }
     },
     "source_sha256": {
-      "forecasts": "e81da9ec6b0e2d658c3b4d947e941f4842fdb64762eb96f7dd7bc5cb12745d32",
+      "forecasts": "c7a96554121d70ea7deb84bae83dc96dc3fb9a166b856affc7fd93ed58f6048e",
       "settlements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "tie_rule": "gt_zero"
