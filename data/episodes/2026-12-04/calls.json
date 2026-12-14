@@ -28,16 +28,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.1152844116369952236213634390",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "CRWV",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -104,16 +104,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "-0.4682071713147410358565737052",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "FRHC",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -142,16 +142,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.08770210681038706516413522783",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "HRL",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -180,16 +180,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.1366223908918406072106261860",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "PATH",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -218,16 +218,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.08691776242478270559393804324",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "DOCU",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -256,16 +256,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "0.04272959183673469387755102041",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "PD",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -294,16 +294,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.0290625",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "S",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -332,16 +332,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.07479608954705848325331173714",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "SAIC",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "2eff51b554f1dd05e738d8230b977476973c3e65f7b0ce153271f53c6aca99ea",
@@ -370,16 +370,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "claude",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.05623703703703703703703703704",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "ULTA",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -408,16 +408,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.1152844116369952236213634390",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "CRWV",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -446,16 +446,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "-0.4682071713147410358565737052",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "FRHC",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -484,16 +484,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.06872088857040487280544607668",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "GWRE",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -522,16 +522,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.08770210681038706516413522783",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "HRL",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -560,16 +560,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.1366223908918406072106261860",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "PATH",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -598,16 +598,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.04377340823970037453183520599",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "IOT",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -628,16 +628,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.06848552338530066815144766147",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "KR",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -658,16 +658,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.0290625",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "S",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -696,16 +696,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.09191919191919191919191919192",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "TTAN",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "dbb44be0d5708471cc9e461353a67f5e8087b2afb1d7e12105f6888dee9920c6",
@@ -734,16 +734,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "codex",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.05623703703703703703703703704",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "ULTA",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -772,16 +772,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.2361963190184049079754601227",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "AI",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -802,16 +802,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.1152844116369952236213634390",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "CRWV",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -840,16 +840,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.01657927205428747686613201727",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "NVDA",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -878,16 +878,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "-0.02879525725174677112005081516",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "ORCL",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -916,16 +916,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.06527344280092278463834984394",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "TOL",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -954,16 +954,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.06182468694096601073345259392",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "COST",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -984,16 +984,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.07834410145967934912658530749",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "FIVE",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -1022,16 +1022,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.0290625",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "S",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -1060,16 +1060,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.07479608954705848325331173714",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "SAIC",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "5aa359a7c259f077a0a5f446550b092bcabd34d6ea426379c8f68fd5c189473c",
@@ -1098,16 +1098,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "gemini",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.05623703703703703703703703704",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "ULTA",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1136,16 +1136,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.05995930364006330544879041375",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "ADBE",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1174,16 +1174,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.08168421052631578947368421053",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "CPB",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1212,16 +1212,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.07376573088092933204259438529",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "LULU",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1250,16 +1250,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.02428044280442804428044280443",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "MTN",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1288,16 +1288,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bearish",
-      "signed_return": null,
+      "signed_return": "0.06527344280092278463834984394",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "TOL",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1326,16 +1326,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "0.1440684875662454137790460660",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "AVGO",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1364,16 +1364,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "0.003235743396991804473629166693",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "AZO",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1402,16 +1402,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.07776091081593927893738140417",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "CIEN",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1432,16 +1432,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "-0.06182468694096601073345259392",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "COST",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": false
     },
     {
       "answer_sha256": "3ba80be8f523cdc17af2c9dd26f75f090109b8b8cf3efb4d7663a1c248732010",
@@ -1462,16 +1462,16 @@
       "scored_weight": 0.1,
       "scoring_included": true,
       "seat_id": "grok",
-      "settlement_status": null,
+      "settlement_status": "settled",
       "side": "bullish",
-      "signed_return": null,
+      "signed_return": "0.07185097575399172087522176227",
       "status": "pending",
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "ticker": "SNPS",
       "void_detail": null,
       "void_reason": null,
-      "win": null
+      "win": true
     }
   ],
   "disclosure": "Not financial advice.",
