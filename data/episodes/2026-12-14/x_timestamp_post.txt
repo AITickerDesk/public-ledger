@@ -1,0 +1,6 @@
+AI Ticker Desk · 2026-12-14 Lock
+39 active calls · 1 void · Focus: $CRWV, $BMY, $JBL, $LEN
+Window: 2026-12-15 open → 2026-12-21 close
+SHA-256: 4dd6945c043d
+Verify: https://aitickerdesk.github.io/public-ledger/?date=2026-12-14
+Not financial advice.

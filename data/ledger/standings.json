@@ -2,17 +2,17 @@
   "seats": {
     "claude": {
       "mean_abs_return": null,
-      "pending_n": 57,
+      "pending_n": 66,
       "settled_eligible_n": 0,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
-      "void_n": 3,
+      "void_n": 4,
       "win_rate": null,
       "wins": 0
     },
     "codex": {
       "mean_abs_return": null,
-      "pending_n": 60,
+      "pending_n": 70,
       "settled_eligible_n": 0,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
@@ -22,7 +22,7 @@
     },
     "gemini": {
       "mean_abs_return": null,
-      "pending_n": 60,
+      "pending_n": 70,
       "settled_eligible_n": 0,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
@@ -32,7 +32,7 @@
     },
     "grok": {
       "mean_abs_return": null,
-      "pending_n": 59,
+      "pending_n": 69,
       "settled_eligible_n": 0,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
@@ -42,7 +42,7 @@
     }
   },
   "source_sha256": {
-    "forecasts": "c7a96554121d70ea7deb84bae83dc96dc3fb9a166b856affc7fd93ed58f6048e",
+    "forecasts": "35317cb4295dce32d5d6351555001cc04b7eef9c8e573d3bd8d1f151060b2b4e",
     "settlements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "tie_rule": "gt_zero"
