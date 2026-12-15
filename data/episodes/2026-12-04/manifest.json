@@ -4,7 +4,7 @@
   "calls_sha256": "a70ffe7ec1f979d9d4ac3002245e80d6c5175919cc17c369bc5cd15766c1aa1c",
   "claim_n": 74,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-15T05:29:23Z",
+  "exported_at_utc": "2026-12-15T05:58:54Z",
   "focus_tickers": [
     "CRWV",
     "S",
@@ -20,6 +20,7 @@
   "rules_version": "v2",
   "run_date": "2026-12-04",
   "run_id": "openweb-20261204-1400pt",
+  "settled_n": 39,
   "t1_open_date": "2026-12-07",
   "t5_close_date": "2026-12-11",
   "void_n": 1

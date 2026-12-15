@@ -4,7 +4,7 @@
   "calls_sha256": "581996ea558d510af75212f81abb4e8c0b02521fc319dc6e3a7a0336b6fb22e3",
   "claim_n": 77,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-15T05:29:23Z",
+  "exported_at_utc": "2026-12-15T05:58:54Z",
   "focus_tickers": [
     "NVDA",
     "CPB",
@@ -20,6 +20,7 @@
   "rules_version": "v2",
   "run_date": "2026-12-07",
   "run_id": "openweb-20261207-1400pt",
+  "settled_n": 38,
   "t1_open_date": "2026-12-08",
   "t5_close_date": "2026-12-14",
   "void_n": 2

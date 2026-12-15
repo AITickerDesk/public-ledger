@@ -4,7 +4,7 @@
   "calls_sha256": "8e8209f2f552652d0791942a436cd8616f187a4a1b6fd5a4c8e158ced1ab9fc9",
   "claim_n": 78,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-15T05:29:23Z",
+  "exported_at_utc": "2026-12-15T05:58:54Z",
   "focus_tickers": [
     "ADBE",
     "AVGO",
@@ -20,6 +20,7 @@
   "rules_version": "v2.1",
   "run_date": "2026-12-10",
   "run_id": "openweb-20261210-1400pt",
+  "settled_n": 0,
   "t1_open_date": "2026-12-11",
   "t5_close_date": "2026-12-17",
   "void_n": 0

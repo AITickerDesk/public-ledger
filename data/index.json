@@ -21,6 +21,7 @@
       "rules_version": "v2.1",
       "run_date": "2026-12-14",
       "run_id": "openweb-20261214-1400pt",
+      "settled_n": 0,
       "t1_open_date": "2026-12-15",
       "t5_close_date": "2026-12-21",
       "void_n": 1
@@ -44,6 +45,7 @@
       "rules_version": "v2.1",
       "run_date": "2026-12-11",
       "run_id": "openweb-20261211-1400pt",
+      "settled_n": 0,
       "t1_open_date": "2026-12-14",
       "t5_close_date": "2026-12-18",
       "void_n": 0
@@ -67,6 +69,7 @@
       "rules_version": "v2.1",
       "run_date": "2026-12-10",
       "run_id": "openweb-20261210-1400pt",
+      "settled_n": 0,
       "t1_open_date": "2026-12-11",
       "t5_close_date": "2026-12-17",
       "void_n": 0
@@ -90,6 +93,7 @@
       "rules_version": "v2.1",
       "run_date": "2026-12-09",
       "run_id": "openweb-20261209-1400pt",
+      "settled_n": 0,
       "t1_open_date": "2026-12-10",
       "t5_close_date": "2026-12-16",
       "void_n": 0
@@ -113,6 +117,7 @@
       "rules_version": "v2.1",
       "run_date": "2026-12-08",
       "run_id": "openweb-20261208-1400pt",
+      "settled_n": 0,
       "t1_open_date": "2026-12-09",
       "t5_close_date": "2026-12-15",
       "void_n": 1
@@ -136,6 +141,7 @@
       "rules_version": "v2",
       "run_date": "2026-12-07",
       "run_id": "openweb-20261207-1400pt",
+      "settled_n": 38,
       "t1_open_date": "2026-12-08",
       "t5_close_date": "2026-12-14",
       "void_n": 2
@@ -159,13 +165,14 @@
       "rules_version": "v2",
       "run_date": "2026-12-04",
       "run_id": "openweb-20261204-1400pt",
+      "settled_n": 39,
       "t1_open_date": "2026-12-07",
       "t5_close_date": "2026-12-11",
       "void_n": 1
     }
   ],
   "disclosure": "Not financial advice.",
-  "generated_at_utc": "2026-12-15T05:29:23Z",
+  "generated_at_utc": "2026-12-15T05:58:54Z",
   "ledger_sha256": {
     "forecasts": "35317cb4295dce32d5d6351555001cc04b7eef9c8e573d3bd8d1f151060b2b4e",
     "settlements": "79c5a3e3c0516c3ec5b29708205070f69c8ce5795d549a1a06c25c30bd73834a",
