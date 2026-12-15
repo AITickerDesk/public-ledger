@@ -264,8 +264,12 @@
     const hasProof = summary.ots_proof_file === "picks_commit.sha256.ots";
     proofStatus(shaStatus, verified, hasProof ? "OTS proof attached" : "No OTS proof attached");
     byId("cli-date").textContent = summary.run_date;
+    const timing = ["Locked 14:00 PT (5:00 PM ET)", summary.settled_label].filter(Boolean).join(" · ");
     byId("crypto-grid").innerHTML = `
       <div class="crypto-box"><div class="crypto-label">Locked Picks SHA-256 · ${esc(summary.rules_version)}</div>
+        <div class="muted">${summary.early_close ? 'T+1 Official Open (9:30 AM ET) → T+5 Official Close (1:00 PM ET)' : 'T+1 Official Open (9:30 AM ET) → T+5 Official Close (4:00 PM ET)'}</div>
+        <div class="muted">${esc(timing)}</div>
+        <a href="?date=${esc(summary.run_date)}">Verify · ${esc(indexDoc.base_url.replace(/^https?:\/\//, "").replace(/\/$/, ""))}/?date=${esc(summary.run_date)}</a>
         <div class="crypto-val">${esc(summary.picks_commit_sha256)}</div>
         <a href="${directory}/picks_commit.json" download>Commitment JSON</a> ·
         <a href="${directory}/picks_commit.sha256" download>Checksum</a>

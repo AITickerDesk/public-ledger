@@ -1,6 +1,8 @@
 AI Ticker Desk · 2026-12-09 Lock
-40 active calls · 0 void · Focus: $LULU, $MU, $TOL, $ADBE
-Window: 2026-12-10 open → 2026-12-16 close
+40 active calls · 0 void · Focus: $LULU, $MU, $TOL
+Locked 14:00 PT (5:00 PM ET)
+T+1 Official Open (9:30 AM ET) → T+5 Official Close (4:00 PM ET)
+2026-12-10 → 2026-12-16
 SHA-256: f6991bbcbf9e
-Verify: https://aitickerdesk.github.io/public-ledger/?date=2026-12-09
+Verification in reply.
 Not financial advice.

@@ -1,10 +1,10 @@
 {
   "active_n": 39,
-  "calls_bytes": 82400,
-  "calls_sha256": "ec6a9a2ccb70098f0f2393e0e85f5e84521e44f7a362e3c666ce42433a4de5de",
+  "calls_bytes": 83752,
+  "calls_sha256": "ba2782d0f92b42691c0cfa460ab068400d8dfa0245033dfa97f3ec9d35f23c92",
   "claim_n": 77,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-15T05:58:54Z",
+  "exported_at_utc": "2026-12-15T22:33:03Z",
   "focus_tickers": [
     "OLLI",
     "CIEN",
@@ -20,7 +20,8 @@
   "rules_version": "v2.1",
   "run_date": "2026-12-08",
   "run_id": "openweb-20261208-1400pt",
-  "settled_n": 0,
+  "settled_label": "2026-12-15 · Settled 14:33 PT (5:33 PM ET)",
+  "settled_n": 39,
   "t1_open_date": "2026-12-09",
   "t5_close_date": "2026-12-15",
   "void_n": 1

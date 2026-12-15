@@ -1,0 +1,1808 @@
+{
+  "as_of_timestamp_pt": "2026-12-15T14:00:00-08:00",
+  "calls": [
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/AI/F1",
+          "source_label": "https://cryptobriefing.com/c3ai-stock-plunges-guidance-withdrawal/",
+          "source_url": "https://cryptobriefing.com/c3ai-stock-plunges-guidance-withdrawal/",
+          "statement": "C3.ai revenue was $53.2 million, down 29% from $75.1 million a year earlier.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/AI/F2",
+          "source_label": "https://cryptobriefing.com/c3ai-stock-plunges-guidance-withdrawal/",
+          "source_url": "https://cryptobriefing.com/c3ai-stock-plunges-guidance-withdrawal/",
+          "statement": "C3.ai shares fell 22% this week and hit an all-time low.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:AI",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "AI",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/BIRK/F1",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/why-birkenstock-plunged-today-181354639.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-birkenstock-plunged-today-181354639.html",
+          "statement": "Birkenstock stock was down 21.7% as of 11:56 a.m. ET on the guidance news.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/BIRK/F2",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/why-birkenstock-plunged-today-181354639.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-birkenstock-plunged-today-181354639.html",
+          "statement": "Adjusted earnings per share ticked from 0.52 euros to 0.51.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:BIRK",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "BIRK",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/JKHY/F1",
+          "source_label": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "source_url": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "statement": "Jack Henry shares slid 4% on a downgrade and price target cut from Barclays.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/JKHY/F2",
+          "source_label": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "source_url": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "statement": "Barclays lowered its rating on Jack Henry to equal weight from overweight.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:JKHY",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "JKHY",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "claude/bearish/OXM/F1",
+          "source_label": "claude / source could not be independently verified",
+          "source_url": "https://www.investing.com/news/stock-market-news/why-is-oxford-industries-stock-plunging-today-93CH-5077476",
+          "statement": "Management lowered its full-year fiscal 2026 adjusted EPS outlook to $0.80–$1.00 from the prior $1.60–$2.00.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "claude/bearish/OXM/F2",
+          "source_label": "claude / source could not be independently verified",
+          "source_url": "https://www.investing.com/news/stock-market-news/why-is-oxford-industries-stock-plunging-today-93CH-5077476",
+          "statement": "The stock was trading near its 52-week low of $20.87 heading into the report.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:OXM",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "OXM",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/RH/F1",
+          "source_label": "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/",
+          "source_url": "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/",
+          "statement": "RH now expects fiscal 2026 revenue growth of 2.7% to 3.2%, down from 5.5% to 7.0% in September.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/RH/F2",
+          "source_label": "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/",
+          "source_url": "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/",
+          "statement": "RH shares closed at $83.29 on Thursday, Dec. 10, down 7.34% in the regular session.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:RH",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "RH",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/CMCSA/F1",
+          "source_label": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "source_url": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "statement": "Comcast shares rose 2.4% after JPMorgan upgraded the stock to overweight from neutral.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/CMCSA/F2",
+          "source_label": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "source_url": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "statement": "The analyst raised the price target to $34 from $29, implying 30% upside from Monday's close.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:CMCSA",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "CMCSA",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/NET/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+          "statement": "Cloudflare announced a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/NET/F2",
+          "source_label": "https://www.marketbeat.com/instant-alerts/price-cloudflare-nyse-net-shares-up-104-after-analyst-upgrade-2026-12-15/",
+          "source_url": "https://www.marketbeat.com/instant-alerts/price-cloudflare-nyse-net-shares-up-104-after-analyst-upgrade-2026-12-15/",
+          "statement": "Cloudflare's fifty-day simple moving average is $315.14.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:NET",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "NET",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/ORCL/F1",
+          "source_label": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "source_url": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "statement": "Oracle shares jumped 4% after posting second quarter earnings of $2.04 per share.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/ORCL/F2",
+          "source_label": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "source_url": "https://cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+          "statement": "Analysts had expected per-share earnings of $1.89 on revenues of $21.32 billion.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ORCL",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "ORCL",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/TRMB/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+          "statement": "Trimble signed agreements to divest its Transportation & Logistics businesses for a combined cash purchase price of $2.2 billion.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:TRMB",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "TRMB",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "7fa6755d9d502df7f9f3d5e02ae14085df426d5701b65aea79748b3c13234985",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/WOR/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/0000108516/000119312526497549/wor-ex99_1.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0000108516/000119312526497549/wor-ex99_1.htm",
+          "statement": "Net sales were $381.1 million, an increase of 16%, with 10% organic growth.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/WOR/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/0000108516/000119312526497549/wor-ex99_1.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0000108516/000119312526497549/wor-ex99_1.htm",
+          "statement": "Adjusted EPS - diluted was $0.90 per share compared to $0.65.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:WOR",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "WOR",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/ABSI/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+          "statement": "Absci said the interim results came from a limited number of participants in an ongoing trial.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ABSI",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "ABSI",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bearish/CRWV/F1",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://agatewire.com/t/CRWV/",
+          "statement": "Nasdaq will remove CoreWeave from the Nasdaq-100 before the open on December 21.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/CRWV/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+          "statement": "CoreWeave's financing subsidiary secured a $4.347 billion delayed-draw term loan facility.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:CRWV",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "CRWV",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/GRAL/F1",
+          "source_label": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+          "source_url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+          "statement": "GRAIL reduced Galleri's self-pay price from $949 to $799, effective immediately.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bearish/GRAL/F2",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://investors.grail.com/news-releases/news-release-details/grail-reports-third-quarter-2026-financial-results",
+          "statement": "GRAIL reported non-GAAP adjusted EBITDA of $(92.6) million.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:GRAL",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "GRAL",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/LEN/F1",
+          "source_label": "https://investors.lennar.com/press-releases/2026/12-02-2026-213019513",
+          "source_url": "https://investors.lennar.com/press-releases/2026/12-02-2026-213019513",
+          "statement": "Lennar scheduled its fourth quarter 2026 earnings release for after the market closes on December 16, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/LEN/F2",
+          "source_label": "https://investors.lennar.com/press-releases/2026/09-16-2026-213038087",
+          "source_url": "https://investors.lennar.com/press-releases/2026/09-16-2026-213038087",
+          "statement": "Lennar guided for home sales gross margin of 15.5% to 16.0%.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:LEN",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "LEN",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/USAR/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+          "statement": "USA Rare Earth's subscription agreements cover 55,350,552 shares of common stock.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/USAR/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129142/ea0314791-424b5_usarare.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129142/ea0314791-424b5_usarare.htm",
+          "statement": "The exercise price of the 2025 PIPE Warrants will be reduced to $5.42.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:USAR",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "USAR",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bullish/ABVX/F1",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://abivax.gcs-web.com/news-releases/news-release-details/abivax-presents-business-updates-and-q3-2026-financial-results",
+          "statement": "Abivax plans to submit a new drug application for obefazimod in ulcerative colitis by the end of 2026.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bullish/ABVX/F2",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://abivax.gcs-web.com/news-releases/news-release-details/abivax-presents-business-updates-and-q3-2026-financial-results",
+          "statement": "Abivax had €1,037.7 million in cash, cash equivalents and short-term investments as of September 30, 2026.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:ABVX",
+      "pick_eligible": false,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.0,
+      "scoring_included": false,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "void_ineligible",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "ABVX",
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe",
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/MLYS/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000142/mlys2026q38kex991.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000142/mlys2026q38kex991.htm",
+          "statement": "Lorundrostat's FDA target action date is December 22, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/MLYS/F2",
+          "source_label": "https://ir.mineralystx.com/news-events/press-releases/detail/60/mineralys-therapeutics-announces-positive-topline-results",
+          "source_url": "https://ir.mineralystx.com/news-events/press-releases/detail/60/mineralys-therapeutics-announces-positive-topline-results",
+          "statement": "The primary-endpoint placebo-adjusted change in automated office systolic blood pressure for the 50 mg lorundrostat group was -9.1 mmHg.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:MLYS",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "MLYS",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/MU/F1",
+          "source_label": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx?mod=article_inline",
+          "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx?mod=article_inline",
+          "statement": "Micron scheduled its fiscal first-quarter results for December 17, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bullish/MU/F2",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning",
+          "statement": "Micron management said approximately 75% of its 2027 supply had already been committed.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:MU",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "MU",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/NET/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+          "statement": "Cloudflare's CPU Compute Infrastructure Agreement provides for approximately $7.9 billion in aggregate payments over its term, subject to adjustments.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/NET/F2",
+          "source_label": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/?ref=pblcty.com",
+          "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/?ref=pblcty.com",
+          "statement": "Cloudflare said it can fully fund the agreement's capital expenditures with assets already on its balance sheet.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:NET",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "NET",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "238dc8a3586ceaee5b9b7662f5607d7494ff48d1e005c42ed5890ecfbf44ee34",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/ROIV/F1",
+          "source_label": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+          "source_url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+          "statement": "Roivant Sciences is scheduled to join the S&P 500 on Dec 21, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/ROIV/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000130/q2fy2026roivantearningsrel.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000130/q2fy2026roivantearningsrel.htm",
+          "statement": "LISRAYA generated $31.0 million in net product revenue in its first 5 weeks of launch.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ROIV",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "ROIV",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/GIS/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy6dpn3ILVnLTvaNfPKefCtVcLL48WiwtcJNjy7S5T9cvu7a749MpjsmGdsLd8RDQS193t-QRVUW0R6s-JDfBMiDEA3ydnn7ypJRYEiLIkK52yqJtjPjYa-zRZAyC9FctCoH1K4KAw0PRE8-qZ4ffwL7h1AY2diGZyMQAHTy0Bp-84XHEU_1YL0C_nNNd4ux2n-EbHOGMmTYHEq1zCVUYC3iuapBA1O61cO3kkIbe73DXRxh_mPKc2tiLkkbeuArZOKyOKqlN-NoT5cONa5CIsZNTkKFoXhfuNDVv3qqF2tuiKvmBye1eo",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy6dpn3ILVnLTvaNfPKefCtVcLL48WiwtcJNjy7S5T9cvu7a749MpjsmGdsLd8RDQS193t-QRVUW0R6s-JDfBMiDEA3ydnn7ypJRYEiLIkK52yqJtjPjYa-zRZAyC9FctCoH1K4KAw0PRE8-qZ4ffwL7h1AY2diGZyMQAHTy0Bp-84XHEU_1YL0C_nNNd4ux2n-EbHOGMmTYHEq1zCVUYC3iuapBA1O61cO3kkIbe73DXRxh_mPKc2tiLkkbeuArZOKyOKqlN-NoT5cONa5CIsZNTkKFoXhfuNDVv3qqF2tuiKvmBye1eo",
+          "statement": "General Mills net sales of $4.4 billion were down 3 percent due to the U.S. yogurt divestiture.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/GIS/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy6dpn3ILVnLTvaNfPKefCtVcLL48WiwtcJNjy7S5T9cvu7a749MpjsmGdsLd8RDQS193t-QRVUW0R6s-JDfBMiDEA3ydnn7ypJRYEiLIkK52yqJtjPjYa-zRZAyC9FctCoH1K4KAw0PRE8-qZ4ffwL7h1AY2diGZyMQAHTy0Bp-84XHEU_1YL0C_nNNd4ux2n-EbHOGMmTYHEq1zCVUYC3iuapBA1O61cO3kkIbe73DXRxh_mPKc2tiLkkbeuArZOKyOKqlN-NoT5cONa5CIsZNTkKFoXhfuNDVv3qqF2tuiKvmBye1eo",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy6dpn3ILVnLTvaNfPKefCtVcLL48WiwtcJNjy7S5T9cvu7a749MpjsmGdsLd8RDQS193t-QRVUW0R6s-JDfBMiDEA3ydnn7ypJRYEiLIkK52yqJtjPjYa-zRZAyC9FctCoH1K4KAw0PRE8-qZ4ffwL7h1AY2diGZyMQAHTy0Bp-84XHEU_1YL0C_nNNd4ux2n-EbHOGMmTYHEq1zCVUYC3iuapBA1O61cO3kkIbe73DXRxh_mPKc2tiLkkbeuArZOKyOKqlN-NoT5cONa5CIsZNTkKFoXhfuNDVv3qqF2tuiKvmBye1eo",
+          "statement": "General Mills adjusted diluted EPS of $0.75 was down 13 percent in constant currency.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:GIS",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "GIS",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/LEN/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYLSMBjllONB-wNCMy1I6fhHreJaPqFMkjhETCv0f4MkTK6rDHEhVTc5itWHohXb5lzChiB7cSbNBOs5UnyrYDD5gRg6SDwyJrgbZg6DqLS2-HM_y9O-6uYJhyITOSLFfJIBxbyEcdSJKMGVH3P31IaCb34IaNXOrOzVM=",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYLSMBjllONB-wNCMy1I6fhHreJaPqFMkjhETCv0f4MkTK6rDHEhVTc5itWHohXb5lzChiB7cSbNBOs5UnyrYDD5gRg6SDwyJrgbZg6DqLS2-HM_y9O-6uYJhyITOSLFfJIBxbyEcdSJKMGVH3P31IaCb34IaNXOrOzVM=",
+          "statement": "Lennar reported that new orders decreased 9% to 20,879 homes compared to the prior year.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bearish/LEN/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLJWG1DzGG7YImQAeyDDj630sCz3pFq0hmYn2y4vyWO0eualvkWTz0LFU0tNYbCGafbSdRhkuV5oQbBNAlJjrk479QoW915pZTF7Pcm0SrmSj-p2R-Luhegv8qVJGXrAh0E-FFKw1q9DjywlJlySkMUPX3HpyBpi64sCg-F0EhHgHcslXTc6HmEK8OhdnF5lNMZ28Y",
+          "statement": "For the fourth quarter of 2026, Lennar expects new orders of approximately 19,500 to 20,500 homes and deliveries of approximately 22,000 to 23,000 homes with gross margin of approximately 15.5% to 16.0%.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:LEN",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "LEN",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/NKE/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVXqUVoKH-Wk3E90Fp0QT7MAuJiGWPhfwTqC_JAQUsDTYCxcqLvHSLCPF0WZHUHkf8dQLCpYUBNNlXP8YPMnAADH10rMdbePKm-7lz469FqOefXQl23px1Bw3L8srY_8w-8xiW7i4Im6p58tbn8NNaQhm67S2d23YaYB96Dl6DY4uHnjkRZKJdTDFPy0R-T6rznYNiSzKfT80XNvPkP8bMRij_58JvJV5k",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVXqUVoKH-Wk3E90Fp0QT7MAuJiGWPhfwTqC_JAQUsDTYCxcqLvHSLCPF0WZHUHkf8dQLCpYUBNNlXP8YPMnAADH10rMdbePKm-7lz469FqOefXQl23px1Bw3L8srY_8w-8xiW7i4Im6p58tbn8NNaQhm67S2d23YaYB96Dl6DY4uHnjkRZKJdTDFPy0R-T6rznYNiSzKfT80XNvPkP8bMRij_58JvJV5k",
+          "statement": "NIKE expects revenues to decline high-single digits in fiscal 2027.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/NKE/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsOi8dRfgtPW84REdY9Hok5ZNJY9bfEjhFe95l9ZuLNCoyLTBmCU2TtFDOKaNa8f0DNWY5UFGcvcwOvFa-clWkwWDG6lorgGhesLvXo-qvGbC5rAngbtxO3-o6ylLH5OcMxM8ax5mZN2Xgy3Xw1EmodxQFx2GIyPSTnOciQZ_nLiXxwRqH7yhjpXL0YMre9fsq21pq",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsOi8dRfgtPW84REdY9Hok5ZNJY9bfEjhFe95l9ZuLNCoyLTBmCU2TtFDOKaNa8f0DNWY5UFGcvcwOvFa-clWkwWDG6lorgGhesLvXo-qvGbC5rAngbtxO3-o6ylLH5OcMxM8ax5mZN2Xgy3Xw1EmodxQFx2GIyPSTnOciQZ_nLiXxwRqH7yhjpXL0YMre9fsq21pq",
+          "statement": "NIKE reported first quarter revenues of $11.2 billion.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:NKE",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "NKE",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bearish/PFE/F1",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFarAwL08w_FVchAnZhm2YTg6fGeABXOa-swYLEGdI8y05_Z8ppf5ux-sTd055ADmjdJYMBfbvvcFRCUzcU4TFZNIeXM1ZVmprLlxNWhcr28mckv_xwW0QFiluxaUhokw5s0QN2VAcSJiRmrcQf3YRMEmkaNgef82A84mOO_ZVm6mzLcVpsTn-OLVY-JEIGBwyyQsleYqudfmQQ9BMRhXjFDvrKID4nbjJAaagSU7c=",
+          "statement": "Pfizer anticipates full-year 2027 revenues to be in the range of $58.0 to $61.0 billion.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bearish/PFE/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFarAwL08w_FVchAnZhm2YTg6fGeABXOa-swYLEGdI8y05_Z8ppf5ux-sTd055ADmjdJYMBfbvvcFRCUzcU4TFZNIeXM1ZVmprLlxNWhcr28mckv_xwW0QFiluxaUhokw5s0QN2VAcSJiRmrcQf3YRMEmkaNgef82A84mOO_ZVm6mzLcVpsTn-OLVY-JEIGBwyyQsleYqudfmQQ9BMRhXjFDvrKID4nbjJAaagSU7c=",
+          "statement": "Pfizer anticipates full-year 2027 Adjusted diluted EPS to be in a range of $2.70 to $2.90.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:PFE",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "PFE",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bearish/WGO/F1",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY1UWIRDGetzRLkgO8mRcbEXUPLs2laedEmJV0gLYi5gmayeFHZER2xsf1e1PonllC0spFAqSrB8DGvIy6IZqQXuE6rw-DBsQAZiCdg0OxVjt4gpkdjuh-qjqyQ2RajShUlOs4SjZ-NOHrdAqBXJ-czYHPgV48os6kH_f8Me3b18ToX35srzc6XU2ArHxv2wBsC0OoLINjfbCrxFGdIL54mhQtr5cRJ0Prr-Krj8jtHmo=",
+          "statement": "Winnebago Industries reported net revenues of $645.1 million compared to $777.3 million in the fourth quarter of Fiscal 2025.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:WGO",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "WGO",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/AVGO/F1",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8BPj6wRl6fNSqo833NGdOOvRcbfUGfu2qxbVAwlPQvw24tox78H0MyWYUFbqz_31zz37KW-KlkrdWRWm4y0fPfZ_-gEk_opIBQiAHEk-bPY_jMEpOl8HISRMrXi1nvl_aNuSCQzY5PFENevyHSKkiZIyxvJddN7pMZ-UjrPvfYQTY5hTsZYpMRqU14S7xpb_koCk0ppKYSxZa_Z05U1PFi-7WRKERf7Vpsy1H55GFfVgt",
+          "statement": "Broadcom reported Q4 AI semiconductor revenue of $22.3 billion, which increased 245% year-over-year.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/AVGO/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8BPj6wRl6fNSqo833NGdOOvRcbfUGfu2qxbVAwlPQvw24tox78H0MyWYUFbqz_31zz37KW-KlkrdWRWm4y0fPfZ_-gEk_opIBQiAHEk-bPY_jMEpOl8HISRMrXi1nvl_aNuSCQzY5PFENevyHSKkiZIyxvJddN7pMZ-UjrPvfYQTY5hTsZYpMRqU14S7xpb_koCk0ppKYSxZa_Z05U1PFi-7WRKERf7Vpsy1H55GFfVgt",
+          "statement": "Broadcom expects First Quarter Fiscal Year 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:AVGO",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "AVGO",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bullish/CCL/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHojsJaFsuvkYvx-cmJwS2Hs1u3mlRkwzbxAjF3_tbvc15IfN5c21IV1pTb5pJfPrENLyvBHqa4SSNpM1KMelnsIPqMXBXFUqAJ5B15TVRDWASx4eRjgDCEbWUG9HyX-PcYs5r6nafrg98y_X7vx3cVkpwdu-vVzl7mgC18nddlGzC5l4aRLP3tTebFAOq6vkq4RMbCcUY=",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHojsJaFsuvkYvx-cmJwS2Hs1u3mlRkwzbxAjF3_tbvc15IfN5c21IV1pTb5pJfPrENLyvBHqa4SSNpM1KMelnsIPqMXBXFUqAJ5B15TVRDWASx4eRjgDCEbWUG9HyX-PcYs5r6nafrg98y_X7vx3cVkpwdu-vVzl7mgC18nddlGzC5l4aRLP3tTebFAOq6vkq4RMbCcUY=",
+          "statement": "Carnival reported 2027 booked occupancy and pricing at record levels.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:CCL",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "CCL",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [],
+      "issuer_id": "ticker:MU",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "MU",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bullish/NET/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGibosoXArTT45T8mWowpN0i9NTja57hvT9r9UVLILYLgfT7g3aF8YoSpxi1S-15UlifP_Nud0uaqZnYN9onRMkH86Pq-b0MQxT5Fu3CM_Q2SgK-MTE3k6VAGco5E1FE0Fkdqtgtg5rC1WCOKikbjyj5qi7oD1txVcqiu2-1nyR0Uwm4j2JUHqHgbGNF2O9HqKhwRTCZuU8jQce5dgKxNwum_62NsVbs2LIUUDJ",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGibosoXArTT45T8mWowpN0i9NTja57hvT9r9UVLILYLgfT7g3aF8YoSpxi1S-15UlifP_Nud0uaqZnYN9onRMkH86Pq-b0MQxT5Fu3CM_Q2SgK-MTE3k6VAGco5E1FE0Fkdqtgtg5rC1WCOKikbjyj5qi7oD1txVcqiu2-1nyR0Uwm4j2JUHqHgbGNF2O9HqKhwRTCZuU8jQce5dgKxNwum_62NsVbs2LIUUDJ",
+          "statement": "Cloudflare announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/NET/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQAFgrDIL1Zi4iwr1FIJMoKf9rcVPg7jQdBy2dnvUaBVB_6Y5Kzgw0B_5AFiHxX6uTDQtFNclrbRrNVYFwvZsFJ2AhxvDUPgbvXTQ1EhuyoG7ODbMXmS5PT1bfNFqaqOhyZ3WNWqEBroaXm9CNo2OrLxdZuXFEGf8sOUlhp_ygqODBxmppg4QWtPkbB9uAF6U8VfgmLMeEhtL-1CasdQLc7CMCYfE3qrcTxDUfO-35c6mKdg==",
+          "statement": "Cloudflare guided total revenue of $875.0 to $876.0 million.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:NET",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "NET",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "58f5a4496e65fa8fab53fa551c851b9928ef16a15f5b94d3bb8a8c691f307d04",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bullish/ORCL/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtlZOBU-Ip9XKX_yvNz2VhF08vMmlAM9CnbvwrxQC5GKFhRvIVRKRcJTanp5ayMSwLCpL44fhTv3R4zLrUzxwBU0LKTdqO0dKd9ddYQgG2KAGYVoI4GXJtKZMiiSsBEn0qwvcOGeJsqO-YKD4mdqLxuZ9QfAZnBRoFn3SeRpts-5Cq",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtlZOBU-Ip9XKX_yvNz2VhF08vMmlAM9CnbvwrxQC5GKFhRvIVRKRcJTanp5ayMSwLCpL44fhTv3R4zLrUzxwBU0LKTdqO0dKd9ddYQgG2KAGYVoI4GXJtKZMiiSsBEn0qwvcOGeJsqO-YKD4mdqLxuZ9QfAZnBRoFn3SeRpts-5Cq",
+          "statement": "Oracle cloud revenues (IaaS + SaaS) increased 80% to $14.3 billion.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ORCL",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "ORCL",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/GIS/F1",
+          "source_label": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx",
+          "source_url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx",
+          "statement": "General Mills plans to report results for its fiscal 2027 second quarter on December 17, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/GIS/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046337/a20260701ex99.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046337/a20260701ex99.htm",
+          "statement": "Adjusted operating profit is expected to be down 13 percent to down 8 percent in constant currency from the base of $2.8 billion reported in fiscal 2026.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:GIS",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "GIS",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/LEN/F1",
+          "source_label": "https://newsroom.lennar.com/2026-12-02-Lennar-Corporation-to-Broadcast-Its-Fourth-Quarter-2026-Earnings-Call-on-December-17,-2026",
+          "source_url": "https://newsroom.lennar.com/2026-12-02-Lennar-Corporation-to-Broadcast-Its-Fourth-Quarter-2026-Earnings-Call-on-December-17,-2026",
+          "statement": "Lennar will release its fourth quarter 2026 earnings after the market closes on December 16, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/LEN/F2",
+          "source_label": "https://www.prnewswire.com/news-releases/lennar-reports-third-quarter-2026-results-302881102.html",
+          "source_url": "https://www.prnewswire.com/news-releases/lennar-reports-third-quarter-2026-results-302881102.html",
+          "statement": "New orders decreased 9%, to 20,879 homes, compared to prior year.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:LEN",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "LEN",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/MLKN/F1",
+          "source_label": "https://news.millerknoll.com/2026-11-18-MillerKnoll-Schedules-Second-Quarter-Fiscal-Year-2027-Conference-Call-and-Webcast",
+          "source_url": "https://news.millerknoll.com/2026-11-18-MillerKnoll-Schedules-Second-Quarter-Fiscal-Year-2027-Conference-Call-and-Webcast",
+          "statement": "MillerKnoll plans to release its second quarter fiscal 2027 financial results on Wednesday, December 16, 2026, after market close.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/MLKN/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000150/mlkn8k_08292026ex991.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000150/mlkn8k_08292026ex991.htm",
+          "statement": "Net sales were $923.4 million, down 3.4% as reported and down 3.3% organically.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:MLKN",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "MLKN",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/NKE/F1",
+          "source_label": "https://investors.nikeinc.com/investors/news-events-and-reports/investor-news/investor-news-details/2026/NIKE-Inc--Announces-Second-Quarter-Fiscal-2027-Earnings-and-Conference-Call/default.aspx",
+          "source_url": "https://investors.nikeinc.com/investors/news-events-and-reports/investor-news/investor-news-details/2026/NIKE-Inc--Announces-Second-Quarter-Fiscal-2027-Earnings-and-Conference-Call/default.aspx",
+          "statement": "NIKE plans to release its second quarter fiscal 2027 financial results on Thursday, December 17, 2026, following the close of regular stock market trading hours.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/NKE/F2",
+          "source_label": "https://about.nike.com/en-GB/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results",
+          "source_url": "https://about.nike.com/en-GB/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results",
+          "statement": "Revenues are expected to decline by high single digits in fiscal 2027.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:NKE",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "NKE",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/WGO/F1",
+          "source_label": "https://www.stocktitan.net/news/WGO/winnebago-industries-to-announce-first-quarter-fiscal-2027-financial-wlfb1cblhg0i.html",
+          "source_url": "https://www.stocktitan.net/news/WGO/winnebago-industries-to-announce-first-quarter-fiscal-2027-financial-wlfb1cblhg0i.html",
+          "statement": "Winnebago plans to issue its first quarter fiscal 2027 financial results before the opening of the New York Stock Exchange on Friday, December 18, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/WGO/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/107687/000162828026066605/exh9912026q4earningsrelease.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026066605/exh9912026q4earningsrelease.htm",
+          "statement": "Net revenues were $645.1 million, a decrease of 17.0% compared to $777.3 million in the fourth quarter of Fiscal 2025.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:WGO",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "WGO",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/ACN/F1",
+          "source_label": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results",
+          "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results",
+          "statement": "Accenture will host a conference call on Thursday, December 17, 2026, to discuss its first-quarter fiscal 2027 financial results, with an earnings news release issued before the call.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/ACN/F2",
+          "source_label": "https://newsroom.accenture.com/content/4q-full-fy26-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results.pdf",
+          "source_url": "https://newsroom.accenture.com/content/4q-full-fy26-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results.pdf",
+          "statement": "The company expects full-year revenue growth of 3% to 6% in local currency.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ACN",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "ACN",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/CCL/F1",
+          "source_label": "https://www.prnewswire.com/news-releases/carnival-corporation-ltd-to-hold-conference-call-on-fourth-quarter-earnings-302962382.html",
+          "source_url": "https://www.prnewswire.com/news-releases/carnival-corporation-ltd-to-hold-conference-call-on-fourth-quarter-earnings-302962382.html",
+          "statement": "Carnival has scheduled a conference call for Friday, December 18, 2026, to discuss fourth-quarter financial results expected to be released that morning.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/CCL/F2",
+          "source_label": "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-revenues-net-yields-and-net-income-302892070.html",
+          "source_url": "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-revenues-net-yields-and-net-income-302892070.html",
+          "statement": "Customer deposits reached a third-quarter record of $7.6 billion, surpassing the prior-year record by $0.5 billion.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:CCL",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "CCL",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/CTAS/F1",
+          "source_label": "https://www.morningstar.com/news/business-wire/20261203578328/cintas-corporation-announces-webcast-for-second-quarter-fiscal-year-2027-results",
+          "source_url": "https://www.morningstar.com/news/business-wire/20261203578328/cintas-corporation-announces-webcast-for-second-quarter-fiscal-year-2027-results",
+          "statement": "Cintas announced that it will release fiscal year 2027 second quarter results on Thursday, December 17, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/CTAS/F2",
+          "source_label": "https://www.cintas.com/about/newsroom/details/news/2026/09/22/cintas-corporation-announces-fiscal-2027-first-quarter-results",
+          "source_url": "https://www.cintas.com/about/newsroom/details/news/2026/09/22/cintas-corporation-announces-fiscal-2027-first-quarter-results",
+          "statement": "Revenue for the first quarter of fiscal 2027 was $3.01 billion compared to $2.72 billion in last year’s first quarter, an increase of 10.9%.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:CTAS",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "CTAS",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/DRI/F1",
+          "source_label": "https://www.prnewswire.com/news-releases/darden-restaurants-to-release-fiscal-2027-second-quarter-results-on-december-18-2026-302943972.html",
+          "source_url": "https://www.prnewswire.com/news-releases/darden-restaurants-to-release-fiscal-2027-second-quarter-results-on-december-18-2026-302943972.html",
+          "statement": "Darden plans to release its fiscal 2027 second quarter financial results before the market opens on Friday, December 18, 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/DRI/F2",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-reports-fiscal-2027-110000894.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-reports-fiscal-2027-110000894.html",
+          "statement": "Total sales increased 5.1% to $3.2 billion.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:DRI",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "DRI",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "e5994b1612d4136deb6bdd8635ec0b981a4825831d42cae28d2a67ce9c43b3c3",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/MU/F1",
+          "source_label": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/",
+          "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/",
+          "statement": "Micron announced that it will hold its fiscal first quarter earnings conference call on Thursday, Dec. 17, 2026, at 2:30 p.m. Mountain time.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/MU/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+          "statement": "The revenue outlook is $61.5 billion ± $1.5 billion.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:MU",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-15T22:32:27.171139+00:00",
+      "run_date": "2026-12-15",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-16",
+      "t5_close_date": "2026-12-22",
+      "ticker": "MU",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    }
+  ],
+  "disclosure": "Not financial advice.",
+  "focus_stances": [
+    {
+      "stances_by_seat": [
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "codex/bearish/LEN/F1",
+            "codex/bearish/LEN/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.61,
+          "rank": 2,
+          "scored_weight": 0.1,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "gemini/bearish/LEN/F1",
+            "gemini/bearish/LEN/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.69,
+          "rank": 2,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "grok/bearish/LEN/F1",
+            "grok/bearish/LEN/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.66,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "LEN",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "codex/bullish/MU/F1",
+            "codex/bullish/MU/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.63,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [],
+          "pick_eligible": true,
+          "probability": 0.72,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "grok/bullish/MU/F1",
+            "grok/bullish/MU/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.63,
+          "rank": 2,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "MU",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "claude/bullish/NET/F1",
+            "claude/bullish/NET/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.58,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "codex/bullish/NET/F1",
+            "codex/bullish/NET/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.58,
+          "rank": 4,
+          "scored_weight": 0.1,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "gemini/bullish/NET/F1",
+            "gemini/bullish/NET/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.68,
+          "rank": 3,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "NET",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "gemini/bullish/CCL/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.64,
+          "rank": 5,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "grok/bullish/CCL/F1",
+            "grok/bullish/CCL/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.61,
+          "rank": 3,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "CCL",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "gemini/bearish/GIS/F1",
+            "gemini/bearish/GIS/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.63,
+          "rank": 5,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "grok/bearish/GIS/F1",
+            "grok/bearish/GIS/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.58,
+          "rank": 4,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "GIS",
+      "topic_type": "consensus"
+    }
+  ],
+  "ineligible_picks": [
+    {
+      "pick_eligible": false,
+      "scored_weight": 0.0,
+      "seat_id": "codex",
+      "side": "bullish",
+      "ticker": "ABVX",
+      "usable_claim_refs": [
+        "codex/bullish/ABVX/F1",
+        "codex/bullish/ABVX/F2"
+      ],
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe"
+    }
+  ],
+  "pack_sha256": "35445dccf77e313a0227cf78579c66aeb7bb73fb4f83f7b029d4e4cde7b9a569",
+  "picks_commit_sha256": "8affc03c20c9f8d1cce753f7d918c42eb798c6e24bd05b1f899db82374a87262",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-15",
+  "run_id": "openweb-20261215-1400pt",
+  "seats": [
+    {
+      "errors_caught": 0,
+      "model_id": "claude-opus-5-5",
+      "seat_id": "claude",
+      "status": "complete",
+      "verifiable_rate": 0.9
+    },
+    {
+      "errors_caught": 0,
+      "model_id": "gpt-6.2-sol",
+      "seat_id": "codex",
+      "status": "complete",
+      "verifiable_rate": 0.75
+    },
+    {
+      "errors_caught": 0,
+      "model_id": "gemini-4-neon-high",
+      "seat_id": "gemini",
+      "status": "complete",
+      "verifiable_rate": 0.65
+    },
+    {
+      "errors_caught": 0,
+      "model_id": "grok-4.7",
+      "seat_id": "grok",
+      "status": "complete",
+      "verifiable_rate": 1.0
+    }
+  ],
+  "t1_open_date": "2026-12-16",
+  "t5_close_date": "2026-12-22"
+}

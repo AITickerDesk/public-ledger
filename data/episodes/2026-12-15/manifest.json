@@ -1,0 +1,27 @@
+{
+  "active_n": 39,
+  "calls_bytes": 77750,
+  "calls_sha256": "78d9cded7a46bac62a9c5a373528ca323e6c5974bfe5a9418cc15454d1de8b56",
+  "claim_n": 73,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-15T22:33:03Z",
+  "focus_tickers": [
+    "LEN",
+    "MU",
+    "NET",
+    "CCL",
+    "GIS"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "35445dccf77e313a0227cf78579c66aeb7bb73fb4f83f7b029d4e4cde7b9a569",
+  "picks_commit_sha256": "8affc03c20c9f8d1cce753f7d918c42eb798c6e24bd05b1f899db82374a87262",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-15",
+  "run_id": "openweb-20261215-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-16",
+  "t5_close_date": "2026-12-22",
+  "void_n": 1
+}
