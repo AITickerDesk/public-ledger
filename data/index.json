@@ -119,7 +119,7 @@
     },
     {
       "active_n": 38,
-      "calls_sha256": "c9df91ca5264e9a2b89644372000451015ffed2bbf43c7d7a02a8a98f235d7da",
+      "calls_sha256": "581996ea558d510af75212f81abb4e8c0b02521fc319dc6e3a7a0336b6fb22e3",
       "claim_n": 77,
       "focus_tickers": [
         "NVDA",
@@ -165,58 +165,58 @@
     }
   ],
   "disclosure": "Not financial advice.",
-  "generated_at_utc": "2026-12-14T22:54:02Z",
+  "generated_at_utc": "2026-12-15T05:29:23Z",
   "ledger_sha256": {
     "forecasts": "35317cb4295dce32d5d6351555001cc04b7eef9c8e573d3bd8d1f151060b2b4e",
-    "settlements": "7702f027b201fa15ab3db71be241e60ca36c967f54946e53be9077a7e2984f05",
-    "standings": "48a19ebe309148ad88109869864316d849d2e49c4c20daf3e3d7bcbd192290cd"
+    "settlements": "79c5a3e3c0516c3ec5b29708205070f69c8ce5795d549a1a06c25c30bd73834a",
+    "standings": "abc391eaaeb565210d69b22c1c6347fc4d929b19c10e20045f6a9d625ffe6eaf"
   },
   "standings": {
     "seats": {
       "claude": {
-        "mean_abs_return": "-0.0369868954608512968741316277",
-        "pending_n": 57,
-        "settled_eligible_n": 9,
+        "mean_abs_return": "0.001738955489872211046759595001",
+        "pending_n": 48,
+        "settled_eligible_n": 18,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
         "void_n": 4,
         "win_rate": "0.4444444444444444444444444444",
-        "wins": 4
+        "wins": 8
       },
       "codex": {
-        "mean_abs_return": "-0.03493550339863432659672418721",
-        "pending_n": 60,
-        "settled_eligible_n": 10,
+        "mean_abs_return": "-0.01169077898547794492161222029",
+        "pending_n": 50,
+        "settled_eligible_n": 20,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
         "void_n": 0,
-        "win_rate": "0.4",
-        "wins": 4
+        "win_rate": "0.45",
+        "wins": 9
       },
       "gemini": {
-        "mean_abs_return": "0.01042737732741227418308679322",
-        "pending_n": 60,
-        "settled_eligible_n": 10,
+        "mean_abs_return": "0.03637906145904662409723308552",
+        "pending_n": 50,
+        "settled_eligible_n": 20,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
         "void_n": 0,
-        "win_rate": "0.4",
-        "wins": 4
+        "win_rate": "0.55",
+        "wins": 11
       },
       "grok": {
-        "mean_abs_return": "0.03845327396129829053409246548",
-        "pending_n": 59,
-        "settled_eligible_n": 10,
+        "mean_abs_return": "0.04399325669401008729296934905",
+        "pending_n": 50,
+        "settled_eligible_n": 19,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
         "void_n": 1,
-        "win_rate": "0.8",
-        "wins": 8
+        "win_rate": "0.7894736842105263157894736842",
+        "wins": 15
       }
     },
     "source_sha256": {
       "forecasts": "35317cb4295dce32d5d6351555001cc04b7eef9c8e573d3bd8d1f151060b2b4e",
-      "settlements": "7702f027b201fa15ab3db71be241e60ca36c967f54946e53be9077a7e2984f05"
+      "settlements": "79c5a3e3c0516c3ec5b29708205070f69c8ce5795d549a1a06c25c30bd73834a"
     },
     "tie_rule": "gt_zero"
   },

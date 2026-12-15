@@ -1,10 +1,10 @@
 {
   "active_n": 38,
-  "calls_bytes": 82510,
-  "calls_sha256": "c9df91ca5264e9a2b89644372000451015ffed2bbf43c7d7a02a8a98f235d7da",
+  "calls_bytes": 83825,
+  "calls_sha256": "581996ea558d510af75212f81abb4e8c0b02521fc319dc6e3a7a0336b6fb22e3",
   "claim_n": 77,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-14T22:54:02Z",
+  "exported_at_utc": "2026-12-15T05:29:23Z",
   "focus_tickers": [
     "NVDA",
     "CPB",
