@@ -1,0 +1,28 @@
+{
+  "active_n": 39,
+  "calls_bytes": 82025,
+  "calls_sha256": "f79c3a3659c8e05108f4a3d94080ae48dbc6bb7d146e48944b019f80cdbdacd7",
+  "claim_n": 79,
+  "disclosure": "Not financial advice.",
+  "early_close": true,
+  "exported_at_utc": "2026-12-17T22:25:27Z",
+  "focus_tickers": [
+    "ACN",
+    "LEN",
+    "JBL",
+    "MLKN",
+    "MU"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "3718b2acac7a1e97542e915aeffb8da893bc3df2a1ba6269b9a3625818fca741",
+  "picks_commit_sha256": "2408d71541ae75b7c48ad2c853a3cce54c977afa295cd500273e97ddab4d1099",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-17",
+  "run_id": "openweb-20261217-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-18",
+  "t5_close_date": "2026-12-24",
+  "void_n": 1
+}

@@ -1,0 +1,8 @@
+AI Ticker Desk · 2026-12-17 Lock
+39 active calls · 1 void · Focus: $ACN, $LEN, $JBL
+Locked 14:00 PT (5:00 PM ET)
+T+1 Official Open (9:30 AM ET) → T+5 Official Close (1:00 PM ET)
+2026-12-18 → 2026-12-24
+SHA-256: 2408d71541ae
+Verification in reply.
+Not financial advice.
