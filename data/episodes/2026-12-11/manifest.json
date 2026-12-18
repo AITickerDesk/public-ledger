@@ -1,10 +1,10 @@
 {
   "active_n": 40,
-  "calls_bytes": 79101,
-  "calls_sha256": "5ebbc32eb12b709470496e00df8c649d32b24ecb0539c20db21bdb09b402ef47",
+  "calls_bytes": 80489,
+  "calls_sha256": "0b309990a20ea5d389eb691defd2135d56ccb3e071746d77eb99623f7819b484",
   "claim_n": 70,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-17T22:25:27Z",
+  "exported_at_utc": "2026-12-18T23:18:04Z",
   "focus_tickers": [
     "ORCL",
     "MU",
@@ -20,7 +20,8 @@
   "rules_version": "v2.1",
   "run_date": "2026-12-11",
   "run_id": "openweb-20261211-1400pt",
-  "settled_n": 0,
+  "settled_label": "2026-12-18 · Settled 14:25 PT (5:25 PM ET)",
+  "settled_n": 40,
   "t1_open_date": "2026-12-14",
   "t5_close_date": "2026-12-18",
   "void_n": 0

@@ -1,0 +1,27 @@
+{
+  "active_n": 38,
+  "calls_bytes": 82227,
+  "calls_sha256": "8e3df5d468a09caa8fb5db242db55cb5e13cb6d66278a10e78b8176658bf5527",
+  "claim_n": 77,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-18T23:18:04Z",
+  "focus_tickers": [
+    "NKE",
+    "CCL",
+    "KBH",
+    "PRGS",
+    "DRI"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "506c4b0c7af1ff3452ca8f3fedb765ad0a1d86a8648114b7a0446a0e0896b65d",
+  "picks_commit_sha256": "90672828cbb700a979b31d6f7acbeca80deb204c5c8e52eb42010cb4a0ac1954",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-18",
+  "run_id": "openweb-20261218-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-21",
+  "t5_close_date": "2026-12-28",
+  "void_n": 2
+}
