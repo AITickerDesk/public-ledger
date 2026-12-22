@@ -1,10 +1,10 @@
 {
   "active_n": 39,
-  "calls_bytes": 80529,
-  "calls_sha256": "143a51ba040989c12d0a8d88d658b8afafd584380a89c787f4e5642a313ceace",
+  "calls_bytes": 81873,
+  "calls_sha256": "ce7e61ad20885b535a5950d45a5882ace1f4518832c6ddde3bb46eb1a209278b",
   "claim_n": 74,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-21T22:25:06Z",
+  "exported_at_utc": "2026-12-22T01:41:00Z",
   "focus_tickers": [
     "CRWV",
     "BMY",
@@ -20,7 +20,8 @@
   "rules_version": "v2.1",
   "run_date": "2026-12-14",
   "run_id": "openweb-20261214-1400pt",
-  "settled_n": 0,
+  "settled_label": "2026-12-21 · Settled 17:41 PT (8:41 PM ET)",
+  "settled_n": 39,
   "t1_open_date": "2026-12-15",
   "t5_close_date": "2026-12-21",
   "void_n": 1
