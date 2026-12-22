@@ -1,0 +1,27 @@
+{
+  "active_n": 37,
+  "calls_bytes": 82827,
+  "calls_sha256": "8eb35a23861217db9b59b5c583e20a439b0f835595f3a556e438b8bc2f155a43",
+  "claim_n": 76,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-22T22:25:26Z",
+  "focus_tickers": [
+    "MP",
+    "GILD",
+    "KBH",
+    "PAYX",
+    "AMRZ"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "bde6018a138780ddbb180e8610ac2b4d63f0fb43a7c5bb3412ccdbe9061b1405",
+  "picks_commit_sha256": "a0b91e252603930c630e51d3077606dcb7bb662c766954423836535eef224f8c",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-22",
+  "run_id": "openweb-20261222-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-23",
+  "t5_close_date": "2026-12-30",
+  "void_n": 3
+}

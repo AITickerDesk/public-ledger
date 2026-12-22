@@ -1,10 +1,10 @@
 {
   "active_n": 39,
-  "calls_bytes": 77750,
-  "calls_sha256": "78d9cded7a46bac62a9c5a373528ca323e6c5974bfe5a9418cc15454d1de8b56",
+  "calls_bytes": 79102,
+  "calls_sha256": "06131e12079cea13f565e7319fd2a5303be4b482b402dc90572eba790113243c",
   "claim_n": 73,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-22T01:41:00Z",
+  "exported_at_utc": "2026-12-22T22:25:26Z",
   "focus_tickers": [
     "LEN",
     "MU",
@@ -20,7 +20,8 @@
   "rules_version": "v2.1",
   "run_date": "2026-12-15",
   "run_id": "openweb-20261215-1400pt",
-  "settled_n": 0,
+  "settled_label": "2026-12-22 · Settled 14:25 PT (5:25 PM ET)",
+  "settled_n": 39,
   "t1_open_date": "2026-12-16",
   "t5_close_date": "2026-12-22",
   "void_n": 1
