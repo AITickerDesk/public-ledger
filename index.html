@@ -44,9 +44,11 @@
         <h2 id="chart-title">Return Trajectory</h2>
         <div class="switches" id="chart-mode" role="group" aria-label="Chart metric">
           <button type="button" value="cumulative" aria-pressed="true">Cumulative Mean Return</button>
+          <button type="button" value="compounded" aria-pressed="false">Compounded (5-Sleeve)</button>
           <button type="button" value="batch" aria-pressed="false">Batch Mean Return</button>
         </div>
       </div>
+      <p class="panel-note chart-note" id="chart-note" hidden></p>
       <ul class="chart-legend" id="chart-legend" aria-label="Model legend"></ul>
       <p class="chart-empty" id="chart-empty">At least two settled batches are needed to chart returns.</p>
       <div class="chart-wrap" id="chart-wrap" hidden>

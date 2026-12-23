@@ -33,9 +33,52 @@
     return sign + (Math.abs(num) * 100).toFixed(2) + "%";
   }
 
-  function chartSeries(byBatch, cumulative) {
+  function isIsoDate(val) {
+    if (typeof val !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(val)) return false;
+    const [y, m, d] = val.split("-").map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d));
+    return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+  }
+
+  function compoundedSeries(byBatch) {
+    const SLEEVE_COUNT = 5;
+    const sleeves = Object.fromEntries(SEAT_ORDER.map(seat => [
+      seat, Array.from({length: SLEEVE_COUNT}, () => ({val: 1 / SLEEVE_COUNT, freeAfter: ""}))]));
+    let skipped = 0;
+    const data = Array.from(byBatch, ([day, rows]) => {
+      const values = Object.fromEntries(SEAT_ORDER.map(seat => {
+        const calls = rows.filter(row => row.seat_id === seat);
+        if (!calls.length) return [seat, null];
+        if (!calls.every(row => isIsoDate(row.t1_open_date) && isIsoDate(row.t5_close_date))) {
+          skipped++;
+          return [seat, null];
+        }
+        const seatSleeves = sleeves[seat];
+        const opens = calls.map(row => row.t1_open_date).sort();
+        const closes = calls.map(row => row.t5_close_date).sort();
+        const t1 = opens[0];
+        const t5 = closes[closes.length - 1];
+        const idle = seatSleeves.filter(sl => !sl.freeAfter || sl.freeAfter < t1);
+        if (t5 < t1 || !idle.length) {
+          skipped++;
+          return [seat, null];
+        }
+        const slot = idle.reduce((best, sl) => (sl.freeAfter < best.freeAfter ? sl : best));
+        const r = mean(calls);
+        slot.val = Math.max(0, slot.val * (1 + r));
+        slot.freeAfter = t5;
+        return [seat, seatSleeves.reduce((sum, sl) => sum + sl.val, 0) - 1];
+      }));
+      return {day, values};
+    });
+    return {data, skipped};
+  }
+
+  function chartSeries(byBatch, mode) {
+    if (mode === "compounded") return compoundedSeries(byBatch);
+    const cumulative = mode === "cumulative";
     const totals = Object.fromEntries(SEAT_ORDER.map(seat => [seat, {sum: 0, count: 0}]));
-    return Array.from(byBatch, ([day, rows]) => {
+    const data = Array.from(byBatch, ([day, rows]) => {
       const values = Object.fromEntries(SEAT_ORDER.map(seat => {
         const calls = rows.filter(row => row.seat_id === seat);
         if (!calls.length) return [seat, null];
@@ -46,6 +89,7 @@
       }));
       return {day, values};
     });
+    return {data, skipped: 0};
   }
 
   function renderChart(byBatch, mode) {
@@ -55,10 +99,28 @@
     empty.hidden = !wrap.hidden;
     empty.textContent = byBatch === null ? "Settlement history unavailable." :
       "At least two settled batches are needed to chart returns.";
+    const {data, skipped} = wrap.hidden ? {data: [], skipped: 0} : chartSeries(byBatch, mode);
+    const note = byId("chart-note");
+    if (note) {
+      if (mode === "compounded" && !wrap.hidden) {
+        note.hidden = false;
+        note.textContent = "Hypothetical 5-sleeve model: 20% starting capital per daily 5-session slate, reinvested upon settlement (no overlap within a sleeve). Equal-weight long/short; excludes fees, borrow costs & slippage. Not financial advice.";
+        if (skipped > 0) {
+          note.textContent += ` ${skipped} unallocated slate${skipped === 1 ? "" : "s"} skipped (no idle sleeve or invalid window).`;
+        }
+      } else {
+        note.hidden = true;
+        note.textContent = "";
+      }
+    }
     if (wrap.hidden) return;
 
-    const data = chartSeries(byBatch, mode === "cumulative");
     const svg = byId("trajectory");
+    svg.setAttribute("aria-label", {
+      cumulative: "Cumulative mean 5-day returns by batch",
+      compounded: "Compounded 5-sleeve hypothetical returns by batch",
+      batch: "Mean 5-day returns by batch",
+    }[mode] || "Mean 5-day returns by batch");
     const tooltip = byId("chart-tooltip");
     const width = wrap.clientWidth;
     const height = 224;

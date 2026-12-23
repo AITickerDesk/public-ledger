@@ -81,6 +81,7 @@ button:disabled { cursor: default; opacity: .55; }
 .seat-split { display: flex; flex-wrap: wrap; gap: 4px 10px; border-top: 1px solid var(--border); padding-top: 8px; }
 .positive { color: var(--bull); }
 .negative { color: var(--bear); }
+.chart-note { margin: 0 0 10px; }
 .chart-legend { list-style: none; margin: 0 0 8px; padding: 0; color: var(--muted); font-size: 12px; }
 .chart-legend li::before {
   content: ""; display: inline-block; width: 13px; height: 3px; margin-right: 6px;
