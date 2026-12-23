@@ -1,49 +1,49 @@
 {
   "seats": {
     "claude": {
-      "mean_abs_return": "0.009543956845150110248989440259",
-      "pending_n": 49,
-      "settled_eligible_n": 76,
-      "unresolved_eligibility_n": 0,
-      "unresolved_n": 0,
-      "void_n": 5,
-      "win_rate": "0.4868421052631578947368421053",
-      "wins": 37
-    },
-    "codex": {
-      "mean_abs_return": "0.01061731326406830319782561522",
-      "pending_n": 44,
-      "settled_eligible_n": 79,
+      "mean_abs_return": "0.007778496516432250657961590473",
+      "pending_n": 47,
+      "settled_eligible_n": 86,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
       "void_n": 7,
-      "win_rate": "0.4810126582278481012658227848",
-      "wins": 38
+      "win_rate": "0.5",
+      "wins": 43
+    },
+    "codex": {
+      "mean_abs_return": "0.008337866273149128157952894220",
+      "pending_n": 43,
+      "settled_eligible_n": 89,
+      "unresolved_eligibility_n": 0,
+      "unresolved_n": 0,
+      "void_n": 8,
+      "win_rate": "0.4719101123595505617977528090",
+      "wins": 42
     },
     "gemini": {
-      "mean_abs_return": "0.03746333287924724195809502539",
-      "pending_n": 47,
-      "settled_eligible_n": 80,
+      "mean_abs_return": "0.03332153553625688201594905039",
+      "pending_n": 44,
+      "settled_eligible_n": 90,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
-      "void_n": 3,
-      "win_rate": "0.6",
-      "wins": 48
+      "void_n": 6,
+      "win_rate": "0.5888888888888888888888888889",
+      "wins": 53
     },
     "grok": {
-      "mean_abs_return": "0.04311425495205111893199680313",
-      "pending_n": 48,
-      "settled_eligible_n": 79,
+      "mean_abs_return": "0.03952189415491147899389454783",
+      "pending_n": 47,
+      "settled_eligible_n": 88,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
-      "void_n": 3,
-      "win_rate": "0.6835443037974683544303797468",
-      "wins": 54
+      "void_n": 5,
+      "win_rate": "0.6818181818181818181818181818",
+      "wins": 60
     }
   },
   "source_sha256": {
-    "forecasts": "2288344aa5f315cba4e9e2fe5bd23f55b1c7e97a8a4c07d10155f822f5df19bf",
-    "settlements": "a7a53c602c11afbdae3e3cdf1f30bb54aa85d27f2773ebbe8806a411838cca44"
+    "forecasts": "4afa699d95869f236bc8e5c3eb43983328e5c8a1c7d66129e11dd5fe1cb74110",
+    "settlements": "b9ebdc8c19dd8537c257a38250bdc0b73d4c6fe2d14afe8bd8d2f292aac42191"
   },
   "tie_rule": "gt_zero"
 }

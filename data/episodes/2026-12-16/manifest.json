@@ -1,10 +1,10 @@
 {
   "active_n": 39,
-  "calls_bytes": 83145,
-  "calls_sha256": "a9eeac80dcbece4cfda18ce6fe3c6102e211f16b9b44cab51e54ead970552e75",
+  "calls_bytes": 84508,
+  "calls_sha256": "65771f7d091fd118843bef07751b8da87ed1ed1b31097482753091c32a10f3d2",
   "claim_n": 78,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-23T05:36:03Z",
+  "exported_at_utc": "2026-12-23T22:25:27Z",
   "focus_tickers": [
     "JBL",
     "MU",
@@ -20,7 +20,8 @@
   "rules_version": "v2.1",
   "run_date": "2026-12-16",
   "run_id": "openweb-20261216-1400pt",
-  "settled_n": 0,
+  "settled_label": "2026-12-23 · Settled 14:25 PT (5:25 PM ET)",
+  "settled_n": 39,
   "t1_open_date": "2026-12-17",
   "t5_close_date": "2026-12-23",
   "void_n": 1

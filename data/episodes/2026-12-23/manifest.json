@@ -1,0 +1,27 @@
+{
+  "active_n": 32,
+  "calls_bytes": 86161,
+  "calls_sha256": "c724a2dc24d85d9477b524ce0add4e70288aca03ca08849628c09064307fda89",
+  "claim_n": 78,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-23T22:25:27Z",
+  "focus_tickers": [
+    "GILD",
+    "NVDA",
+    "USAR",
+    "REFI",
+    "NLY"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "332294b8d11c869c0bee673e9e09d42b20451ee8b8043472f6ab699b66c6f603",
+  "picks_commit_sha256": "303a53250ab34a57edfc494e85cdecffe28ac7cb52d094d78660efcd0c99767b",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-23",
+  "run_id": "openweb-20261223-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-24",
+  "t5_close_date": "2026-12-31",
+  "void_n": 8
+}
