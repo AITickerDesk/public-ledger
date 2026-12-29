@@ -3,6 +3,30 @@
   "brand": "AI Ticker Desk",
   "dates": [
     {
+      "active_n": 35,
+      "calls_sha256": "ff537580a4e42646b098871b5d1d19436db2730d0f8369ce6a2962eb9907c84a",
+      "claim_n": 77,
+      "focus_tickers": [
+        "MSTR",
+        "AAL",
+        "LMT",
+        "LRCX",
+        "MP"
+      ],
+      "ots_proof_file": "picks_commit.sha256.ots",
+      "ots_status": "preserved",
+      "ots_target": "picks_commit.sha256",
+      "pack_sha256": "64f0b55f5cc54fdeb4c6794f0f99a1bc60084ade3c7f10dc3aec9adc52e4fa8d",
+      "picks_commit_sha256": "0314f4ef80e6f462f744f3b180d4b9968810c856e559023dd45040e8f36af648",
+      "rules_version": "v2.1",
+      "run_date": "2026-12-28",
+      "run_id": "openweb-20261228-1400pt",
+      "settled_n": 0,
+      "t1_open_date": "2026-12-29",
+      "t5_close_date": "2027-01-05",
+      "void_n": 5
+    },
+    {
       "active_n": 34,
       "calls_sha256": "ad9e05e4a09b38ac257d6328636f3e827289c7ed1aa742c68b14f139725e0007",
       "claim_n": 79,
@@ -374,47 +398,47 @@
     }
   ],
   "disclosure": "Not financial advice.",
-  "generated_at_utc": "2026-12-29T00:52:45Z",
+  "generated_at_utc": "2026-12-29T01:36:42Z",
   "ledger_sha256": {
-    "forecasts": "4c582bd6c8a928f44e9d740618cee88046a0a97958ecb1f0891b6bd932b4ea28",
+    "forecasts": "53d097153cb04acde1aa7b848cbb8ad604cbe2a79014712de6f97c9a1843e8bb",
     "settlements": "a5939b246fbb272160c073cea55f16a5e46a26f30379344ad1c3bac52dc5ec51",
-    "standings": "9087201e9ebbaeb02109072e56cf3d49eedffbdffb38d4ab09ac485831bae417"
+    "standings": "263a5dd1cfc781f19da0445cf38ccb138e77f96c1979a6f40e1606008029bdc6"
   },
   "standings": {
     "seats": {
       "claude": {
         "mean_abs_return": "0.002661623408486972424781269422",
-        "pending_n": 36,
+        "pending_n": 43,
         "settled_eligible_n": 105,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
-        "void_n": 9,
+        "void_n": 12,
         "win_rate": "0.4666666666666666666666666667",
         "wins": 49
       },
       "codex": {
         "mean_abs_return": "0.002335706327783117144423358346",
-        "pending_n": 33,
+        "pending_n": 42,
         "settled_eligible_n": 108,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
-        "void_n": 9,
+        "void_n": 10,
         "win_rate": "0.4444444444444444444444444444",
         "wins": 48
       },
       "gemini": {
         "mean_abs_return": "0.02481485638786415722087938773",
-        "pending_n": 34,
+        "pending_n": 43,
         "settled_eligible_n": 109,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
-        "void_n": 7,
+        "void_n": 8,
         "win_rate": "0.5412844036697247706422018349",
         "wins": 59
       },
       "grok": {
         "mean_abs_return": "0.03214451098274094314093677818",
-        "pending_n": 35,
+        "pending_n": 45,
         "settled_eligible_n": 108,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
@@ -424,7 +448,7 @@
       }
     },
     "source_sha256": {
-      "forecasts": "4c582bd6c8a928f44e9d740618cee88046a0a97958ecb1f0891b6bd932b4ea28",
+      "forecasts": "53d097153cb04acde1aa7b848cbb8ad604cbe2a79014712de6f97c9a1843e8bb",
       "settlements": "a5939b246fbb272160c073cea55f16a5e46a26f30379344ad1c3bac52dc5ec51"
     },
     "tie_rule": "gt_zero"

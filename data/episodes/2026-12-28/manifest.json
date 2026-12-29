@@ -1,0 +1,27 @@
+{
+  "active_n": 35,
+  "calls_bytes": 80774,
+  "calls_sha256": "ff537580a4e42646b098871b5d1d19436db2730d0f8369ce6a2962eb9907c84a",
+  "claim_n": 77,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-29T01:36:42Z",
+  "focus_tickers": [
+    "MSTR",
+    "AAL",
+    "LMT",
+    "LRCX",
+    "MP"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "64f0b55f5cc54fdeb4c6794f0f99a1bc60084ade3c7f10dc3aec9adc52e4fa8d",
+  "picks_commit_sha256": "0314f4ef80e6f462f744f3b180d4b9968810c856e559023dd45040e8f36af648",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-28",
+  "run_id": "openweb-20261228-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-29",
+  "t5_close_date": "2027-01-05",
+  "void_n": 5
+}
