@@ -1,0 +1,27 @@
+{
+  "active_n": 35,
+  "calls_bytes": 80875,
+  "calls_sha256": "22bf392047c018e412ab1171ee83e99dd337eb02a71dd2ba80eacbcde2551d9e",
+  "claim_n": 75,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-29T22:25:30Z",
+  "focus_tickers": [
+    "AVAH",
+    "IONQ",
+    "WRLD",
+    "APTV",
+    "MU"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "9bc0ae681be78eba707017b14ff6995546e76a396b5c27f04d0384d970fcc700",
+  "picks_commit_sha256": "27df1f698411060b7ffc6661b6127419dd67ec8fa280aec146ec6f81f09aa79c",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-29",
+  "run_id": "openweb-20261229-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-30",
+  "t5_close_date": "2027-01-06",
+  "void_n": 5
+}

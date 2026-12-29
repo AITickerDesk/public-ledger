@@ -1,0 +1,1884 @@
+{
+  "as_of_timestamp_pt": "2026-12-29T14:00:00-08:00",
+  "calls": [
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/ANT/F1",
+          "source_label": "https://www.highwire.news/insights/anthropic-lockup-schedule",
+          "source_url": "https://www.highwire.news/insights/anthropic-lockup-schedule",
+          "statement": "The day 48 lock-up release covers up to 174 million Class A shares and up to 129 million Class N shares.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/ANT/F2",
+          "source_label": "https://www.highwire.news/insights/anthropic-lockup-schedule",
+          "source_url": "https://www.highwire.news/insights/anthropic-lockup-schedule",
+          "statement": "As of December 26, 2026, ANT last closed at $157.05 on December 24, 2026, compared with the $83 IPO price.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ANT",
+      "pick_eligible": false,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.0,
+      "scoring_included": false,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "void_ineligible",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "ANT",
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe",
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/APTV/F1",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/aptiv-p-500-going-strait-210245930.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/aptiv-p-500-going-strait-210245930.html",
+          "statement": "Aptiv closed at $37.73, up 0.4%, for a market value of $7.64 billion.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/APTV/F2",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/aptiv-p-500-going-strait-210245930.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/aptiv-p-500-going-strait-210245930.html",
+          "statement": "Aptiv moves to the S&P SmallCap 600 before the open on Tuesday, Jan. 5.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:APTV",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "APTV",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/MU/F1",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "Micron Technology (MU) lost 4.54% and Nvidia (NVDA) lost 1.23%.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/MU/F2",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "Memory chip stocks fell on concern about growing competition from CXMT, a Chinese rival, according to a Yahoo Finance report cited by the source.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:MU",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "MU",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/SMCI/F1",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-29-2026-093800509.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-29-2026-093800509.html",
+          "statement": "Super Micro Computer (SMCI) fell 3.4% after Singapore authorities charged Megaspeed.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/SMCI/F2",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "A US bill limiting AI chip sales to China is due to become law on Friday.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:SMCI",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "SMCI",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/WRLD/F1",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "World Acceptance will leave the S&P SmallCap 600 before trading opens on Tuesday, January 5, when Aptiv takes its place.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bearish/WRLD/F2",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
+          "statement": "S&P Dow Jones Indices stated that World Acceptance is no longer representative of the small-cap market space.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:WRLD",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "WRLD",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/AVAH/F1",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
+          "statement": "S&P Dow Jones Indices said Aveanna Healthcare Holdings Inc. (AVAH) will replace Centerspace in an index change.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/AVAH/F2",
+          "source_label": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "statement": "AVAH was up 6.4% in the morning movers list and is set to join the S&P SmallCap 600 before the January 5 open.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:AVAH",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "AVAH",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/IONQ/F1",
+          "source_label": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
+          "statement": "S&P Dow Jones Indices said IonQ Inc. (IONQ) will replace Equitable Holdings Inc. (EQH) in an index change.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/IONQ/F2",
+          "source_label": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "statement": "IONQ was up 6.9% in the morning movers list and is set to join the S&P MidCap 400 before the January 4 open.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:IONQ",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "IONQ",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/MRNA/F1",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "Moderna (MRNA) closed up 6.89% while Arbutus Biopharma (ABUS) closed down 18.21%.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/MRNA/F2",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "The court held that Moderna was protected from infringement claims over doses it sold to the US government.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:MRNA",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "MRNA",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/OKTA/F1",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "Okta (OKTA) closed up 4.99% as cybersecurity stocks rose, while BUG, a fund that owns them, closed up 2.31%.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/OKTA/F2",
+          "source_label": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "statement": "The cybersecurity group has soared as AI speeds up cyberattacks, according to a CNBC report cited by the source.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:OKTA",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "OKTA",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "33f960d7d2cc5e863fcaabb185665d935ee7c0958fc5e41e3a55acbdf0ca67a9",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/UTI/F1",
+          "source_label": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "statement": "UTI was up 6.1% in the morning movers list.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "claude/bullish/UTI/F2",
+          "source_label": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+          "statement": "Coliseum Capital disclosed $25.2M in share purchases of UTI.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:UTI",
+      "pick_eligible": false,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.0,
+      "scoring_included": false,
+      "seat_id": "claude",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "void_ineligible",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "UTI",
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe",
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/ACIC/F1",
+          "source_label": "https://investors.amcoastal.com/news/news-details/2026/American-Coastal-Insurance-Corporation-Declares-Special-Cash-Dividend-of-0-75-Per-Share/default.aspx",
+          "source_url": "https://investors.amcoastal.com/news/news-details/2026/American-Coastal-Insurance-Corporation-Declares-Special-Cash-Dividend-of-0-75-Per-Share/default.aspx",
+          "statement": "American Coastal declared a special cash dividend of $0.75 per common share.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bearish/ACIC/F2",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://infomemo.theocc.com/infomemos?number=60648#page=1",
+          "statement": "The special dividend goes ex-distribution on January 4, 2027.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:ACIC",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "ACIC",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/IIPR/F1",
+          "source_label": "https://investors.innovativeindustrialproperties.com/news/news-details/2026/Innovative-Industrial-Properties-Declares-Fourth-Quarter-2026-Dividends/default.aspx",
+          "source_url": "https://investors.innovativeindustrialproperties.com/news/news-details/2026/Innovative-Industrial-Properties-Declares-Fourth-Quarter-2026-Dividends/default.aspx",
+          "statement": "Innovative Industrial Properties declared a fourth quarter 2026 dividend of $1.90 per common share.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/IIPR/F2",
+          "source_label": "https://stockanalysis.com/stocks/iipr/dividend/",
+          "source_url": "https://stockanalysis.com/stocks/iipr/dividend/",
+          "statement": "The next ex-dividend date is Dec 31, 2026.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:IIPR",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "IIPR",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/NLY/F1",
+          "source_label": "https://investor.annaly.com/news-insights/press-releases/2026/12-09-2026-211539348",
+          "source_url": "https://investor.annaly.com/news-insights/press-releases/2026/12-09-2026-211539348",
+          "statement": "Annaly declared a fourth quarter 2026 cash dividend of $0.75 per common share.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/NLY/F2",
+          "source_label": "https://investor.annaly.com/news-insights/press-releases/2026/12-09-2026-211539348",
+          "source_url": "https://investor.annaly.com/news-insights/press-releases/2026/12-09-2026-211539348",
+          "statement": "The ex-dividend date is December 31, 2026.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:NLY",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "NLY",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bearish/ORI/F1",
+          "source_label": "https://ir.oldrepublic.com/news/news-details/2026/OLD-REPUBLIC-ANNOUNCES-SPECIAL-DIVIDEND/default.aspx",
+          "source_url": "https://ir.oldrepublic.com/news/news-details/2026/OLD-REPUBLIC-ANNOUNCES-SPECIAL-DIVIDEND/default.aspx",
+          "statement": "Old Republic declared a special cash dividend of $1.50 per share.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bearish/ORI/F2",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://infomemo.theocc.com/infomemos?number=60647#page=1",
+          "statement": "The special dividend goes ex-distribution on January 4, 2027.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:ORI",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "ORI",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bearish/REFI/F1",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://investors.refi.reit/news-releases/news-release-details/chicago-atlantic-real-estate-finance-declares-common-stock-16",
+          "statement": "Chicago Atlantic declared a quarterly cash dividend of $0.47 per share for the fourth quarter of 2026.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bearish/REFI/F2",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://investors.refi.reit/stock-information/dividends-splits",
+          "statement": "The dividend's ex-date is 12/31/2026.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:REFI",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "REFI",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/AGLT/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/ex_1059412.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/ex_1059412.htm",
+          "statement": "Agility secured more than $300 million in committed multiyear orders for Digit 5, subject to contractual milestones, product features and specifications.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bullish/AGLT/F2",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html",
+          "statement": "Agility scheduled the Digit 5 unveiling for Jan. 6 at 10:30 a.m. PT.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:AGLT",
+      "pick_eligible": false,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.0,
+      "scoring_included": false,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "void_ineligible",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "AGLT",
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe",
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/ALM/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226051508/ex99-1.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226051508/ex99-1.htm",
+          "statement": "Almonty's CEO expected U.S. defense procurement rules to scrutinize tungsten mining origin beginning January 1, 2027.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ALM",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "ALM",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/AVAH/F1",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1832332/000119312526456864/avah-ex99_1.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1832332/000119312526456864/avah-ex99_1.htm",
+          "statement": "Adjusted EBITDA increased 25.0% year over year in Q3 2026.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/AVAH/F2",
+          "source_label": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+          "source_url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+          "statement": "Aveanna Healthcare Holdings is scheduled to join the S&P SmallCap 600 on January 5, 2027.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:AVAH",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "AVAH",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/IONQ/F1",
+          "source_label": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion",
+          "source_url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion",
+          "statement": "IonQ raised its full-year 2026 revenue guidance to between $505 million and $515 million.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/IONQ/F2",
+          "source_label": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+          "source_url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+          "statement": "IonQ is scheduled to join the S&P MidCap 400 on January 4, 2027.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:IONQ",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "IONQ",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "64eb80e2c6ab9cc8fa3398cbf9a2fee96605c3af0684c5404fa1a24e7e183385",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "codex/bullish/XPEV/F1",
+          "source_label": "codex / source could not be independently verified",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3412532/0/en/xpeng-announces-vehicle-delivery-results-for-november-2026.html",
+          "statement": "XPeng achieved a monthly delivery record of 60,041 vehicles in November.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "codex/bullish/XPEV/F2",
+          "source_label": "https://eletric-vehicles.com/general/nio-xpeng-rivian-and-lucid-fall-as-u-s-ev-shares-slide/",
+          "source_url": "https://eletric-vehicles.com/general/nio-xpeng-rivian-and-lucid-fall-as-u-s-ev-shares-slide/",
+          "statement": "XPeng's quarterly guidance implies December deliveries of 58,722 to 63,722 vehicles.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:XPEV",
+      "pick_eligible": false,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.0,
+      "scoring_included": false,
+      "seat_id": "codex",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "void_ineligible",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "XPEV",
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe",
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bearish/AAL/F1",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuFHHnHJ3Il-dSryGAT-V9Tbk0VJSTET1jRJGZcQApxRHLoPVsBkyW7FkgjI2mLQ0KKsmv3ozqIzPatQT9cQsLCJc9IVQgFx8lW-V4JZiVkqU1Gu3B013ohyEwlpHp_J4LUEem6BGBSyML30E88wlGtIcj29by7BjCc3o55UzY5njX3NvEj6HzdV_MGLVOTrf6ykCKq80JiVmVPRD-Qn5UJacyxbaA_LgI4DOKiURyeg==",
+          "statement": "All 24 US to Cuba services on American Airlines' Monday, December 28, 2026 timetable were canceled after the FAA placed Cuban airspace off limits to American carriers.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bearish/AAL/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGaWQiqvf6CkpONNNY23ip8C74YANr-5vgBN2C9JtUM-0V8FB2UZfk6GJoGTIIO1GMK0pE95Ljcxhqy0MS4g8tX_ol6WQPhnOTph57tvsFShPPP_uoMYMHMSAn9eBhbodzPEcOYFmp70gI8cIUVVXfTpBU2G03wM-VUwegm52RTCLRHOa9WAFDJESlklhbSZItfy4Uf-GI7pjVuC67NAs5XlPc0Jo=",
+          "statement": "American Airlines had USD 36.4 billion of total debt at quarter end.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:AAL",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "AAL",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/KBH/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpcbLDl_1gOp3RL71T5FGOhl_VT8eqW0RgjVvn-3UPeHURi-kqUw99IM5O2qMgMQOxOfXOmpP9cC7UlY9UnjddxE8ZaeU9i0-HQqSyEzdNxryhKEcLSWbOab6q7nFPTZdtdcqLXtlHxP38v9gpsKmJYXJ5WO6w4G_k6xXKiN598bjnJSa5wLcGiSc82lram3Dz51zviRCRmLYMZfscAB89pDO-Eu3IX9_K1ZuHCFrKlrgRdp7d5RgNW7E5msBGoyxPP_RfC6NcUoTLQHKx8X4=",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpcbLDl_1gOp3RL71T5FGOhl_VT8eqW0RgjVvn-3UPeHURi-kqUw99IM5O2qMgMQOxOfXOmpP9cC7UlY9UnjddxE8ZaeU9i0-HQqSyEzdNxryhKEcLSWbOab6q7nFPTZdtdcqLXtlHxP38v9gpsKmJYXJ5WO6w4G_k6xXKiN598bjnJSa5wLcGiSc82lram3Dz51zviRCRmLYMZfscAB89pDO-Eu3IX9_K1ZuHCFrKlrgRdp7d5RgNW7E5msBGoyxPP_RfC6NcUoTLQHKx8X4=",
+          "statement": "KB Home projected housing gross profit margin in the range of 11.2% to 12.8%, assuming no inventory-related charges.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/KBH/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWpzMvl0BSKtQgxYOUApTXRfkyQabc3G7oNcAuEMg5vJZqKlvwfMswO9WYuQnf2uex-ngTozQwG131oyEdTdsHJajHrSjcDKg5ZM8ipS5KqXdNygWa_9mNu19gSIdN48PO7YZ-mOx-6svnMFMt72b5eo6k8Z6sEWg69kC4-ILyEeFg3V5isthMXINGvgyn3r_2nVOi0W4l-YBXZw6Ad-Q_gzpnqm7w6gWVp8QFUJHhK4-kOrkKcxcNr2Myxo7NZpTSNu2gWEoxgfsTWLSjg8Q=",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWpzMvl0BSKtQgxYOUApTXRfkyQabc3G7oNcAuEMg5vJZqKlvwfMswO9WYuQnf2uex-ngTozQwG131oyEdTdsHJajHrSjcDKg5ZM8ipS5KqXdNygWa_9mNu19gSIdN48PO7YZ-mOx-6svnMFMt72b5eo6k8Z6sEWg69kC4-ILyEeFg3V5isthMXINGvgyn3r_2nVOi0W4l-YBXZw6Ad-Q_gzpnqm7w6gWVp8QFUJHhK4-kOrkKcxcNr2Myxo7NZpTSNu2gWEoxgfsTWLSjg8Q=",
+          "statement": "KB Home stated that its 2027 first quarter guidance reflects the volatile market environment and that it expects first quarter revenues and profitability to represent the low points of the year.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:KBH",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "KBH",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/MSTR/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcAZC9-OOenHKYwsub5P7j2mO7bjMxEXQ-7_8GQngMyXon7q7AfbTyvoapT4Cir4EyAUKCOUb7pyjwXDghbvOqjKCYT8sXiPVCILKxlN5MTxvRk0YShf9EweWj-KpPNYHGWATOVyE1rJuc3iYvuYFEumTcm1xOpC7jt1ALJSr8PZUxVpUQJK-83EyXw_Mz0IyvmdeXgIISguibVR4_ZWarXVZmcDMwLcqsvrsaZpaNKqPDYQfVhUJd82PQmXKv",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcAZC9-OOenHKYwsub5P7j2mO7bjMxEXQ-7_8GQngMyXon7q7AfbTyvoapT4Cir4EyAUKCOUb7pyjwXDghbvOqjKCYT8sXiPVCILKxlN5MTxvRk0YShf9EweWj-KpPNYHGWATOVyE1rJuc3iYvuYFEumTcm1xOpC7jt1ALJSr8PZUxVpUQJK-83EyXw_Mz0IyvmdeXgIISguibVR4_ZWarXVZmcDMwLcqsvrsaZpaNKqPDYQfVhUJd82PQmXKv",
+          "statement": "Strategy issued 4,870,765 MSTR shares.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/MSTR/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJGzOS7JOyvNFBRY_4ymSaOrvRoobeVmegmg7guTtG9Rny2VXLnfV4gq5SUkJnWl_6CElFlTBraWIj_k-w_uJC-TS0bDXE6TaBx4zFxUXdp6gSD5JMmKp8BpVbAO7YzkPZ8T-VbWOHXHYK76w2-pcmM5IagfYltgBMsZrJYA==",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJGzOS7JOyvNFBRY_4ymSaOrvRoobeVmegmg7guTtG9Rny2VXLnfV4gq5SUkJnWl_6CElFlTBraWIj_k-w_uJC-TS0bDXE6TaBx4zFxUXdp6gSD5JMmKp8BpVbAO7YzkPZ8T-VbWOHXHYK76w2-pcmM5IagfYltgBMsZrJYA==",
+          "statement": "Strategy's 855,000 BTC holdings were acquired at an average of $75,340 per coin.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:MSTR",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "MSTR",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/MU/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRI1t-e8UWBgrSWdxmzH_39KRN38PvF_mBBuL63EnPzDXubQZgJu2sTWbMBTGf8388HkpdMhdgVFp2-KT3ceVyU5StSRyS4hhbh3KFC-ndn4EAGvdKCkXei-u-1jcJHUix19IS6kjceIlb5THomnO3Ucg=",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRI1t-e8UWBgrSWdxmzH_39KRN38PvF_mBBuL63EnPzDXubQZgJu2sTWbMBTGf8388HkpdMhdgVFp2-KT3ceVyU5StSRyS4hhbh3KFC-ndn4EAGvdKCkXei-u-1jcJHUix19IS6kjceIlb5THomnO3Ucg=",
+          "statement": "The Deputy Secretary of Defense decided to delist ChangXin Memory Technologies, Inc. (CXMT) from the section 1260H list of Chinese military companies.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/MU/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK6QYYzA_t1TFYBan6C1jUcUEJSJMqs1KuV7rkFITz7qER-N21zIo1U0r0HGGi97NoZw1v46jEPvhmEJpYmJ54vHlLuEU5hvlDci_sjNfjAK7aHaMCZRPn7rxRQDy5NKgkkFYEpNibfdPGagkarnEtH9aqshY1x7I1dKGYygCtD98=",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK6QYYzA_t1TFYBan6C1jUcUEJSJMqs1KuV7rkFITz7qER-N21zIo1U0r0HGGi97NoZw1v46jEPvhmEJpYmJ54vHlLuEU5hvlDci_sjNfjAK7aHaMCZRPn7rxRQDy5NKgkkFYEpNibfdPGagkarnEtH9aqshY1x7I1dKGYygCtD98=",
+          "statement": "Micron Technology (MU) lost 4.54% as worries over limits on chip exports weighed on sentiment.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:MU",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "MU",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/WRLD/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanIjO0L8G-xXFfn0kBQsNAqCwvIwS1ozAYKzlINRsh3LWrk02KcXZ13eWAvZOwaGbBlmRd6et_eNTbatjBsMtvTlfFBZMgvW5lvFqVcpChX5p6OqAy9uEISAOdx6dayxGiJB83QHLXLA4lH4RhqMNWiw1o4P0dkMwaz7z48Le82wXzG-1",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanIjO0L8G-xXFfn0kBQsNAqCwvIwS1ozAYKzlINRsh3LWrk02KcXZ13eWAvZOwaGbBlmRd6et_eNTbatjBsMtvTlfFBZMgvW5lvFqVcpChX5p6OqAy9uEISAOdx6dayxGiJB83QHLXLA4lH4RhqMNWiw1o4P0dkMwaz7z48Le82wXzG-1",
+          "statement": "Aptiv will replace World Acceptance Corp. (NASD: WRLD) in the S&P SmallCap 600 effective prior to the opening of trading on Tuesday, January 5.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bearish/WRLD/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanIjO0L8G-xXFfn0kBQsNAqCwvIwS1ozAYKzlINRsh3LWrk02KcXZ13eWAvZOwaGbBlmRd6et_eNTbatjBsMtvTlfFBZMgvW5lvFqVcpChX5p6OqAy9uEISAOdx6dayxGiJB83QHLXLA4lH4RhqMNWiw1o4P0dkMwaz7z48Le82wXzG-1",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanIjO0L8G-xXFfn0kBQsNAqCwvIwS1ozAYKzlINRsh3LWrk02KcXZ13eWAvZOwaGbBlmRd6et_eNTbatjBsMtvTlfFBZMgvW5lvFqVcpChX5p6OqAy9uEISAOdx6dayxGiJB83QHLXLA4lH4RhqMNWiw1o4P0dkMwaz7z48Le82wXzG-1",
+          "statement": "S&P Dow Jones Indices stated that World Acceptance is no longer representative of the small-cap market space.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:WRLD",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "WRLD",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bullish/AVAH/F1",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanIjO0L8G-xXFfn0kBQsNAqCwvIwS1ozAYKzlINRsh3LWrk02KcXZ13eWAvZOwaGbBlmRd6et_eNTbatjBsMtvTlfFBZMgvW5lvFqVcpChX5p6OqAy9uEISAOdx6dayxGiJB83QHLXLA4lH4RhqMNWiw1o4P0dkMwaz7z48Le82wXzG-1",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanIjO0L8G-xXFfn0kBQsNAqCwvIwS1ozAYKzlINRsh3LWrk02KcXZ13eWAvZOwaGbBlmRd6et_eNTbatjBsMtvTlfFBZMgvW5lvFqVcpChX5p6OqAy9uEISAOdx6dayxGiJB83QHLXLA4lH4RhqMNWiw1o4P0dkMwaz7z48Le82wXzG-1",
+          "statement": "Aveanna Healthcare Holdings Inc. (NASD: AVAH) will replace Centerspace (NYSE: CSR) in the S&P SmallCap 600 effective prior to the opening of trading on Tuesday, January 5.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/AVAH/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLffe_IFtq2A3vxyiUzr0kRtxXKxf9BYZZO2mBwESIn1LlPS6O5AZZJUn7Hdl7H28N8NTaRbCgRkVy9J4gejBldI4tahKHa6bi6wthvgHDpiVxpFVogyhdD5K1YoSstCidMoa4yHU=",
+          "statement": "Aveanna Healthcare reported Adjusted EBITDA for Q3 2026 of $100.1 million.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:AVAH",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "AVAH",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/DG/F1",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOAjjMfmn6CBFNyi6AnZ5E8ge5k155byAndHuBa6WJyfDjMaVY0UMfbtQUay-35r0HHvRfeSgNi_SJoXwN0XXqXEOHHW6bwBgq-vB3C81F42Tfp_TFtS1bmpSt_fKC9DjjEthcRGJIUwuIUj069vu06_amYB-cymicplkEywDsQo2jsL_JtGtNB-VKopAMLwewFk3UccfxN_Ta4Yu92drSRVqyq6dorDIrvvpH",
+          "statement": "Dollar General reported net sales of $11.1 billion.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/DG/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOAjjMfmn6CBFNyi6AnZ5E8ge5k155byAndHuBa6WJyfDjMaVY0UMfbtQUay-35r0HHvRfeSgNi_SJoXwN0XXqXEOHHW6bwBgq-vB3C81F42Tfp_TFtS1bmpSt_fKC9DjjEthcRGJIUwuIUj069vu06_amYB-cymicplkEywDsQo2jsL_JtGtNB-VKopAMLwewFk3UccfxN_Ta4Yu92drSRVqyq6dorDIrvvpH",
+          "statement": "Dollar General reported diluted earnings per share of $1.49.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:DG",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "DG",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/EOLS/F1",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZm-lMyS1OYs0jKl_euLxKKNtV7jmGIDlRK4DTyS5BV9xWH5K_FCzQZGO2QOpliw0iywV1EgGZkikQnCgEp-1yqb9K_RtbNaqwYrlIHhcPrIKa-Vns7J4pxSfa6RJKA1zd-s_kX7YforOrudoPC9PGnUN-_L0w66mjgEHAI2VZ0UgHaf-lJA3830smE3EG0Xu5KuTo3D9bWsQ1iRWLcnz97bdDF40SZtczpde9v_QPELYK6Svccmft3Rc9_ydpouQn3GRGM8nl",
+          "statement": "The U.S. Food and Drug Administration (FDA) approved Evolus's Evolysse Sculpt injectable hyaluronic acid gel product for cheek augmentation to improve the shape and contour of the mid-face.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/EOLS/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhRWYmeBYB75bTi9Q8VTz9hZXfeyH4JpsvTqPmiUwjLFDnH0Y_Su6eL6NURHXZkGSmkKbqCDnja4fhMMQcIKaP0ehqF_sSRKq2Hm9odUztLX4p1dMSrABHAn5xcIDTmK0W3tkimvgSeT6MbKUjN-HDCUm9CbHmDdvXzE65f2zRdmnU_k-lMtb9TE8xfCKLvOZ00poYAvS4oVIPN-AurJUSsvSf7C8HUQNkDArTxVGAqDk8Y6gVCcMtbXcsKh37VFTZi88b8cE5",
+          "statement": "Evolus expects Evolysse Sculpt to begin contributing to revenue in the first quarter of 2027.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:EOLS",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "EOLS",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/IBKR/F1",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvPReN61IXBAwx_AYvWOZyD722zFQu1Fz8KSg3dLl-1Uif528r5i8HNV5b8suHBFc3Pvd_mxqr9ol97OAbUL_NlP19Ex89Xudel18OMog4jm6x1smnKBFyCBpi3QpwuHW0cyzU4LhpvagzVMm_US0VRtEpoByyHagkEK5Y-20xKuQyt8qRfZyzjuW14OwChjkyTAU9Ks8BfOGZOTb4PL1xFbTMBLJtfQBTiXOjaY4f4tTHav3XJdZN6ahzeNGfYxFk9F6XRgvksOrNSgzkePu85s6Qlx2KYyg3VkTVXiQ0si2DcvFPyD3csBYN0ybxCHRBfOL4MG_WJEC5l_o=",
+          "statement": "Interactive Brokers reported ending client equity of $899.5 billion.",
+          "verdict": "UNVERIFIABLE"
+        },
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "gemini/bullish/IBKR/F2",
+          "source_label": "gemini / source could not be independently verified",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt6J62l7X765tgnpX3LqGDMDDXj-ABJUokOeWr_Qc5MyJqPO632MjU2WFwzBGlHQw6YrxZSjolBXdiku9utBXg6WleY_M_oKKD4wJOJ7VIo_8PkPR0lb9h6Dt9Idu4d8juOQQtT2Zek5axhojm7WX2AGvE8jzyFHydPrP3_I9xZfQj36mpsnzrqo9KacG2gxlKjBSVirpK4QCqW4_l6eEUQ-4_kyHRC_2w74Lmpx_FbrBTFZqq1FOVmKxcIaiZRPX0fqwF0nMQ_4S7Z1Z011muc_WPQNvkw7c2-md1-3o3HkZqK3Q5H27Rc5_asGGDHN1julyZETs2mta3Wg==",
+          "statement": "Interactive Brokers reported ending client margin loan balances of $91.8 billion.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:IBKR",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "IBKR",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "0b24421508ea89262987731a52b902b76395159acf559207a3764050decb43ff",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "gemini/bullish/STNG/F2",
+          "source_label": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtl4Bn-eK3O87wlyWM3VglnwzKi5QDM9-8ailaj0NBZ-eEgB90U_MjvZ9JjhOXSsZZsVRJzSLKN9wcURgR9IdReBYYi4rLkuN4gOBkiSAUNzm64kGQeY1xXnl9fEVijJKTHwHOe65m3GR7BGEbWC9M_5uuiKUPQqQXI10PWsKz6ykyMDkmbBZMfWpB0op6-k80ozIVpyQPze_B9QWybTpw8NrSqsdlqH4R7cRu5UhlfPBixr-LFO3k8Tv0sCHTmaNmc8emitoCg7YYVPc4XQ==",
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtl4Bn-eK3O87wlyWM3VglnwzKi5QDM9-8ailaj0NBZ-eEgB90U_MjvZ9JjhOXSsZZsVRJzSLKN9wcURgR9IdReBYYi4rLkuN4gOBkiSAUNzm64kGQeY1xXnl9fEVijJKTHwHOe65m3GR7BGEbWC9M_5uuiKUPQqQXI10PWsKz6ykyMDkmbBZMfWpB0op6-k80ozIVpyQPze_B9QWybTpw8NrSqsdlqH4R7cRu5UhlfPBixr-LFO3k8Tv0sCHTmaNmc8emitoCg7YYVPc4XQ==",
+          "statement": "For the three months ended September 30, 2026, Scorpio Tankers reported net income of $224.3 million.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:STNG",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "gemini",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "STNG",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/APTV/F1",
+          "source_label": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "source_url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "statement": "Axiom Solutions International will be added to the S&P 500 effective prior to the opening of trading on Monday, January 4, 2027 replacing Aptiv plc.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/APTV/F2",
+          "source_label": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "source_url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "statement": "Effective prior to the opening of trading on Tuesday, January 5, Aptiv will replace World Acceptance in the S&P SmallCap 600.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:APTV",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "APTV",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "model_attributed",
+          "claim_ref": "grok/bearish/CALM/F1",
+          "source_label": "grok / source could not be independently verified",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415864/0/en/cal-maine-foods-schedules-second-quarter-fiscal-2027-earnings-release-conference-call-and-webcast.html",
+          "statement": "It will report results for the second quarter of fiscal 2027 at approximately 6:00 a.m. ET on Wednesday, January 6, 2027.",
+          "verdict": "UNVERIFIABLE"
+        }
+      ],
+      "issuer_id": "ticker:CALM",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "CALM",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/NVDA/F1",
+          "source_label": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm",
+          "source_url": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm",
+          "statement": "A statutory ban on licensing restricted chips, including Nvidia's Blackwell, to China will take hold when the Export Controls Modernization Act of 2026 becomes law around January 1.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:NVDA",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "NVDA",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/ORI/F1",
+          "source_label": "https://www.prnewswire.com/news-releases/old-republic-announces-special-dividend-302962647.html",
+          "source_url": "https://www.prnewswire.com/news-releases/old-republic-announces-special-dividend-302962647.html",
+          "statement": "Its Board of Directors declared a special cash dividend of $1.50 per share.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/ORI/F2",
+          "source_label": "https://www.prnewswire.com/news-releases/old-republic-announces-special-dividend-302962647.html",
+          "source_url": "https://www.prnewswire.com/news-releases/old-republic-announces-special-dividend-302962647.html",
+          "statement": "This special dividend is payable on January 18, 2027 to shareholders of record on January 4, 2027 and will return approximately $360 million to shareholders.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ORI",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "ORI",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/WRLD/F1",
+          "source_label": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "source_url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "statement": "Effective prior to the opening of trading on Tuesday, January 5, Aptiv will replace World Acceptance in the S&P SmallCap 600.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bearish/WRLD/F2",
+          "source_label": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "source_url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "statement": "World Acceptance is no longer representative of the small-cap market space.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:WRLD",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bearish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "WRLD",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/ANT/F1",
+          "source_label": "https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/",
+          "source_url": "https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/",
+          "statement": "5 January, the 48th day after the prospectus, is the third stage, with up to 303 million shares in all.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/ANT/F2",
+          "source_label": "https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/",
+          "source_url": "https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/",
+          "statement": "The last release of the same size, on 15 December, did not push the stock down: it rose that day and kept climbing to $155.07 on 18 December.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:ANT",
+      "pick_eligible": false,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.0,
+      "scoring_included": false,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "void_ineligible",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "ANT",
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe",
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/AVAH/F1",
+          "source_label": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "source_url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "statement": "Aveanna Healthcare Holdings will replace Centerspace in the S&P SmallCap 600 effective prior to the opening of trading on Tuesday, January 5.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/AVAH/F2",
+          "source_label": "https://www.sec.gov/Archives/edgar/data/1832332/000119312526456864/avah-ex99_1.htm",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1832332/000119312526456864/avah-ex99_1.htm",
+          "statement": "Adjusted EBITDA for Q3 2026 was $100.1 million, a 25.0% increase over the prior year period.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:AVAH",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "AVAH",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/IONQ/F1",
+          "source_label": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "source_url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "statement": "IonQ will replace Equitable Holdings in the S&P MidCap 400 effective prior to the opening of trading on Monday, January 4.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/IONQ/F2",
+          "source_label": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "source_url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+          "statement": "Corebridge Financial is acquiring Equitable Holdings in a deal expected to be completed soon pending final conditions.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:IONQ",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "IONQ",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/PENG/F1",
+          "source_label": "https://ir.penguinsolutions.com/news/news-details/2026/Penguin-Solutions-Sets-Conference-Call-for-First-Quarter-Fiscal-2027-Results/default.aspx",
+          "source_url": "https://ir.penguinsolutions.com/news/news-details/2026/Penguin-Solutions-Sets-Conference-Call-for-First-Quarter-Fiscal-2027-Results/default.aspx",
+          "statement": "Penguin Solutions, Inc. will host a conference call on Tuesday, January 5, 2027, at 1:30 p.m. Pacific Time.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:PENG",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "PENG",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    },
+    {
+      "answer_sha256": "bc322f23266a0fb07d4d775cf8d64ecb406930323be5ecc909cee9b88fc1cebc",
+      "claims": [
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/RPM/F1",
+          "source_label": "https://stockanalysis.com/news/pr/352521-rpm-to-announce-fiscal-2027-second-quarter-results-on-january-5-2027/",
+          "source_url": "https://stockanalysis.com/news/pr/352521-rpm-to-announce-fiscal-2027-second-quarter-results-on-january-5-2027/",
+          "statement": "RPM will release its financial results for the fiscal 2027 second quarter at approximately 6:45 a.m. Eastern Time on Tuesday, January 5, 2027.",
+          "verdict": "PASS"
+        },
+        {
+          "attribution_tier": "verified_source",
+          "claim_ref": "grok/bullish/RPM/F2",
+          "source_label": "https://stockanalysis.com/news/pr/287111-rpm-reports-record-fiscal-2027-first-quarter-results/",
+          "source_url": "https://stockanalysis.com/news/pr/287111-rpm-reports-record-fiscal-2027-first-quarter-results/",
+          "statement": "Fiscal 2027 second-quarter outlook projects sales and adjusted EBITDA to increase in the low- to mid-single-digit range.",
+          "verdict": "PASS"
+        }
+      ],
+      "issuer_id": "ticker:RPM",
+      "pick_eligible": true,
+      "recorded_at": "2026-12-29T22:17:11.426944+00:00",
+      "run_date": "2026-12-29",
+      "scored_weight": 0.1,
+      "scoring_included": true,
+      "seat_id": "grok",
+      "settlement_status": null,
+      "side": "bullish",
+      "signed_return": null,
+      "status": "pending",
+      "t1_open_date": "2026-12-30",
+      "t5_close_date": "2027-01-06",
+      "ticker": "RPM",
+      "void_detail": null,
+      "void_reason": null,
+      "win": null
+    }
+  ],
+  "disclosure": "Not financial advice.",
+  "focus_stances": [
+    {
+      "stances_by_seat": [
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "claude/bullish/AVAH/F1",
+            "claude/bullish/AVAH/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.56,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "codex/bullish/AVAH/F1",
+            "codex/bullish/AVAH/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.61,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "gemini/bullish/AVAH/F1",
+            "gemini/bullish/AVAH/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.71,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "grok/bullish/AVAH/F1",
+            "grok/bullish/AVAH/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.67,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "AVAH",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "claude/bullish/IONQ/F1",
+            "claude/bullish/IONQ/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.51,
+          "rank": 5,
+          "scored_weight": 0.1,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "codex/bullish/IONQ/F1",
+            "codex/bullish/IONQ/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.54,
+          "rank": 5,
+          "scored_weight": 0.1,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bullish",
+          "evidence_refs": [
+            "grok/bullish/IONQ/F1",
+            "grok/bullish/IONQ/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.61,
+          "rank": 2,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "IONQ",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "claude/bearish/WRLD/F1",
+            "claude/bearish/WRLD/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.56,
+          "rank": 1,
+          "scored_weight": 0.1,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "gemini/bearish/WRLD/F1",
+            "gemini/bearish/WRLD/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.65,
+          "rank": 4,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "grok/bearish/WRLD/F1",
+            "grok/bearish/WRLD/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.58,
+          "rank": 3,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "WRLD",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "claude/bearish/APTV/F1",
+            "claude/bearish/APTV/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.54,
+          "rank": 2,
+          "scored_weight": 0.1,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "grok/bearish/APTV/F1",
+            "grok/bearish/APTV/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.63,
+          "rank": 2,
+          "scored_weight": 0.1,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "APTV",
+      "topic_type": "consensus"
+    },
+    {
+      "stances_by_seat": [
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "claude/bearish/MU/F1",
+            "claude/bearish/MU/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.52,
+          "rank": 5,
+          "scored_weight": 0.1,
+          "seat_id": "claude",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "codex",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "bearish",
+          "evidence_refs": [
+            "gemini/bearish/MU/F1",
+            "gemini/bearish/MU/F2"
+          ],
+          "pick_eligible": true,
+          "probability": 0.69,
+          "rank": 2,
+          "scored_weight": 0.1,
+          "seat_id": "gemini",
+          "void_detail": null,
+          "void_reason": null
+        },
+        {
+          "call": "not_selected",
+          "evidence_refs": [],
+          "pick_eligible": null,
+          "probability": null,
+          "rank": null,
+          "scored_weight": null,
+          "seat_id": "grok",
+          "void_detail": null,
+          "void_reason": null
+        }
+      ],
+      "ticker": "MU",
+      "topic_type": "consensus"
+    }
+  ],
+  "ineligible_picks": [
+    {
+      "pick_eligible": false,
+      "scored_weight": 0.0,
+      "seat_id": "claude",
+      "side": "bearish",
+      "ticker": "ANT",
+      "usable_claim_refs": [
+        "claude/bearish/ANT/F1",
+        "claude/bearish/ANT/F2"
+      ],
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe"
+    },
+    {
+      "pick_eligible": false,
+      "scored_weight": 0.0,
+      "seat_id": "claude",
+      "side": "bullish",
+      "ticker": "UTI",
+      "usable_claim_refs": [
+        "claude/bullish/UTI/F1",
+        "claude/bullish/UTI/F2"
+      ],
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe"
+    },
+    {
+      "pick_eligible": false,
+      "scored_weight": 0.0,
+      "seat_id": "codex",
+      "side": "bullish",
+      "ticker": "AGLT",
+      "usable_claim_refs": [
+        "codex/bullish/AGLT/F1",
+        "codex/bullish/AGLT/F2"
+      ],
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe"
+    },
+    {
+      "pick_eligible": false,
+      "scored_weight": 0.0,
+      "seat_id": "codex",
+      "side": "bullish",
+      "ticker": "XPEV",
+      "usable_claim_refs": [
+        "codex/bullish/XPEV/F1",
+        "codex/bullish/XPEV/F2"
+      ],
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe"
+    },
+    {
+      "pick_eligible": false,
+      "scored_weight": 0.0,
+      "seat_id": "grok",
+      "side": "bullish",
+      "ticker": "ANT",
+      "usable_claim_refs": [
+        "grok/bullish/ANT/F1",
+        "grok/bullish/ANT/F2"
+      ],
+      "void_detail": "outside_universe",
+      "void_reason": "outside_universe"
+    }
+  ],
+  "pack_sha256": "9bc0ae681be78eba707017b14ff6995546e76a396b5c27f04d0384d970fcc700",
+  "picks_commit_sha256": "27df1f698411060b7ffc6661b6127419dd67ec8fa280aec146ec6f81f09aa79c",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-29",
+  "run_id": "openweb-20261229-1400pt",
+  "seats": [
+    {
+      "errors_caught": 0,
+      "model_id": "claude-fable-5-2",
+      "seat_id": "claude",
+      "status": "complete",
+      "verifiable_rate": 1.0
+    },
+    {
+      "errors_caught": 0,
+      "model_id": "gpt-6.3-astra",
+      "seat_id": "codex",
+      "status": "complete",
+      "verifiable_rate": 0.7
+    },
+    {
+      "errors_caught": 0,
+      "model_id": "gemini-4-neon-xhigh",
+      "seat_id": "gemini",
+      "status": "complete",
+      "verifiable_rate": 0.55
+    },
+    {
+      "errors_caught": 0,
+      "model_id": "grok-4.7",
+      "seat_id": "grok",
+      "status": "complete",
+      "verifiable_rate": 0.95
+    }
+  ],
+  "t1_open_date": "2026-12-30",
+  "t5_close_date": "2027-01-06"
+}
