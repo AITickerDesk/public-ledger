@@ -3,6 +3,30 @@
   "brand": "AI Ticker Desk",
   "dates": [
     {
+      "active_n": 36,
+      "calls_sha256": "0ec999b0be7eab148aff4bf8adee7b053e9233a0fe982fa74ee8fd0dda0edf3c",
+      "claim_n": 73,
+      "focus_tickers": [
+        "IONQ",
+        "STZ",
+        "PENG",
+        "FLEX",
+        "JLHL"
+      ],
+      "ots_proof_file": "picks_commit.sha256.ots",
+      "ots_status": "preserved",
+      "ots_target": "picks_commit.sha256",
+      "pack_sha256": "29991d5eee96e15afdfed0b83ed566eefab01c8f442bd3d2922db90aab6b1110",
+      "picks_commit_sha256": "0079d77368a7dcf26ad6cd9656374f91e2f0e283e6fed14bf4cc57045c86f62a",
+      "rules_version": "v2.1",
+      "run_date": "2026-12-30",
+      "run_id": "openweb-20261230-1400pt",
+      "settled_n": 0,
+      "t1_open_date": "2026-12-31",
+      "t5_close_date": "2027-01-07",
+      "void_n": 4
+    },
+    {
       "active_n": 35,
       "calls_sha256": "22bf392047c018e412ab1171ee83e99dd337eb02a71dd2ba80eacbcde2551d9e",
       "claim_n": 75,
@@ -100,7 +124,7 @@
     },
     {
       "active_n": 37,
-      "calls_sha256": "8eb35a23861217db9b59b5c583e20a439b0f835595f3a556e438b8bc2f155a43",
+      "calls_sha256": "c772489cabf6b000176fcaa42ca90c37c034e81f5bfe53c4f76ea523f5827afe",
       "claim_n": 76,
       "focus_tickers": [
         "MP",
@@ -117,7 +141,8 @@
       "rules_version": "v2.1",
       "run_date": "2026-12-22",
       "run_id": "openweb-20261222-1400pt",
-      "settled_n": 0,
+      "settled_label": "2026-12-30 · Settled 14:25 PT (5:25 PM ET)",
+      "settled_n": 37,
       "t1_open_date": "2026-12-23",
       "t5_close_date": "2026-12-30",
       "void_n": 3
@@ -423,58 +448,58 @@
     }
   ],
   "disclosure": "Not financial advice.",
-  "generated_at_utc": "2026-12-29T22:25:30Z",
+  "generated_at_utc": "2026-12-30T22:25:29Z",
   "ledger_sha256": {
-    "forecasts": "95c8aab8945ad53a5d0f8eca7bf32e889914a8d60e0e14107ed8671541e162ee",
-    "settlements": "c40b5e802bf2bad765ef1173a913d5adb416df9c64c1a5cfb66faa4c65c0e8bb",
-    "standings": "1a2e45aebf5ec404120c6fc3a076efe461cd3e6b2c6857acfd1945ca8bb3b6cb"
+    "forecasts": "9f128458fcc11d44f7c2e2fafb807cfcdc97f08f516944fda0c1ac02bc26ac35",
+    "settlements": "d8a2d171816b12aaa56f97a71454635bf511aef2262928cb4a97618206289771",
+    "standings": "fb56fe945d097b108beb51fbc4a6a8a9e6bfeb8a492b6f437733d213dd52fea5"
   },
   "standings": {
     "seats": {
       "claude": {
-        "mean_abs_return": "0.002298828421469678590429614476",
-        "pending_n": 41,
-        "settled_eligible_n": 115,
+        "mean_abs_return": "0.002023620762244676739063544146",
+        "pending_n": 38,
+        "settled_eligible_n": 125,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
-        "void_n": 14,
-        "win_rate": "0.4521739130434782608695652174",
-        "wins": 52
+        "void_n": 17,
+        "win_rate": "0.448",
+        "wins": 56
       },
       "codex": {
-        "mean_abs_return": "0.002729937524401022418597882633",
+        "mean_abs_return": "0.001465521943752530365270843382",
         "pending_n": 44,
-        "settled_eligible_n": 114,
+        "settled_eligible_n": 123,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
-        "void_n": 12,
-        "win_rate": "0.4298245614035087719298245614",
-        "wins": 49
+        "void_n": 13,
+        "win_rate": "0.4227642276422764227642276423",
+        "wins": 52
       },
       "gemini": {
-        "mean_abs_return": "0.02162064992448319694986302943",
-        "pending_n": 44,
-        "settled_eligible_n": 118,
+        "mean_abs_return": "0.02039439982523492522929726757",
+        "pending_n": 45,
+        "settled_eligible_n": 127,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
         "void_n": 8,
-        "win_rate": "0.5084745762711864406779661017",
-        "wins": 60
+        "win_rate": "0.5196850393700787401574803150",
+        "wins": 66
       },
       "grok": {
-        "mean_abs_return": "0.02759384158399836475144032364",
-        "pending_n": 44,
-        "settled_eligible_n": 118,
+        "mean_abs_return": "0.02499296670264421378782144998",
+        "pending_n": 45,
+        "settled_eligible_n": 127,
         "unresolved_eligibility_n": 0,
         "unresolved_n": 0,
         "void_n": 8,
-        "win_rate": "0.6101694915254237288135593220",
-        "wins": 72
+        "win_rate": "0.5826771653543307086614173228",
+        "wins": 74
       }
     },
     "source_sha256": {
-      "forecasts": "95c8aab8945ad53a5d0f8eca7bf32e889914a8d60e0e14107ed8671541e162ee",
-      "settlements": "c40b5e802bf2bad765ef1173a913d5adb416df9c64c1a5cfb66faa4c65c0e8bb"
+      "forecasts": "9f128458fcc11d44f7c2e2fafb807cfcdc97f08f516944fda0c1ac02bc26ac35",
+      "settlements": "d8a2d171816b12aaa56f97a71454635bf511aef2262928cb4a97618206289771"
     },
     "tie_rule": "gt_zero"
   },

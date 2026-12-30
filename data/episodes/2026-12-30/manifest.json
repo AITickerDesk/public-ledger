@@ -1,0 +1,27 @@
+{
+  "active_n": 36,
+  "calls_bytes": 81391,
+  "calls_sha256": "0ec999b0be7eab148aff4bf8adee7b053e9233a0fe982fa74ee8fd0dda0edf3c",
+  "claim_n": 73,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-30T22:25:29Z",
+  "focus_tickers": [
+    "IONQ",
+    "STZ",
+    "PENG",
+    "FLEX",
+    "JLHL"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "29991d5eee96e15afdfed0b83ed566eefab01c8f442bd3d2922db90aab6b1110",
+  "picks_commit_sha256": "0079d77368a7dcf26ad6cd9656374f91e2f0e283e6fed14bf4cc57045c86f62a",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-30",
+  "run_id": "openweb-20261230-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2026-12-31",
+  "t5_close_date": "2027-01-07",
+  "void_n": 4
+}
