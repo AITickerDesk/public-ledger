@@ -1,0 +1,27 @@
+{
+  "active_n": 38,
+  "calls_bytes": 77278,
+  "calls_sha256": "0146a148ed603225d80eaa52f90fa95a8e5c647ce5cb9789696e769f0838423e",
+  "claim_n": 71,
+  "disclosure": "Not financial advice.",
+  "exported_at_utc": "2026-12-31T22:25:30Z",
+  "focus_tickers": [
+    "APLD",
+    "OKTA",
+    "ANT",
+    "CAG",
+    "CALM"
+  ],
+  "ots_proof_file": "picks_commit.sha256.ots",
+  "ots_status": "preserved",
+  "ots_target": "picks_commit.sha256",
+  "pack_sha256": "74c1f5e324fdcb89f0369bd9d98a8585e8a030819097a32b456bd9910f979787",
+  "picks_commit_sha256": "4111a639e8baa13206876dfc9750e1dfbe5abf0b3d3729947b90284eb9c75491",
+  "rules_version": "v2.1",
+  "run_date": "2026-12-31",
+  "run_id": "openweb-20261231-1400pt",
+  "settled_n": 0,
+  "t1_open_date": "2027-01-04",
+  "t5_close_date": "2027-01-08",
+  "void_n": 2
+}
