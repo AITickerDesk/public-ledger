@@ -1,49 +1,49 @@
 {
   "seats": {
     "claude": {
-      "mean_abs_return": "0.002023620762244676739063544146",
-      "pending_n": 48,
-      "settled_eligible_n": 125,
+      "mean_abs_return": "-0.001096503309546781484504301038",
+      "pending_n": 40,
+      "settled_eligible_n": 133,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
       "void_n": 17,
-      "win_rate": "0.448",
-      "wins": 56
+      "win_rate": "0.4285714285714285714285714286",
+      "wins": 57
     },
     "codex": {
-      "mean_abs_return": "0.001465521943752530365270843382",
-      "pending_n": 52,
-      "settled_eligible_n": 123,
+      "mean_abs_return": "0.0005997687941535007572884771264",
+      "pending_n": 43,
+      "settled_eligible_n": 131,
       "unresolved_eligibility_n": 0,
-      "unresolved_n": 0,
+      "unresolved_n": 1,
       "void_n": 15,
-      "win_rate": "0.4227642276422764227642276423",
-      "wins": 52
+      "win_rate": "0.4274809160305343511450381679",
+      "wins": 56
     },
     "gemini": {
-      "mean_abs_return": "0.02039439982523492522929726757",
-      "pending_n": 55,
-      "settled_eligible_n": 127,
+      "mean_abs_return": "0.01906795847385647136269373516",
+      "pending_n": 48,
+      "settled_eligible_n": 134,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
       "void_n": 8,
-      "win_rate": "0.5196850393700787401574803150",
-      "wins": 66
+      "win_rate": "0.5223880597014925373134328358",
+      "wins": 70
     },
     "grok": {
-      "mean_abs_return": "0.02499296670264421378782144998",
-      "pending_n": 55,
-      "settled_eligible_n": 127,
+      "mean_abs_return": "0.02029429531943285533385718694",
+      "pending_n": 47,
+      "settled_eligible_n": 135,
       "unresolved_eligibility_n": 0,
       "unresolved_n": 0,
       "void_n": 8,
-      "win_rate": "0.5826771653543307086614173228",
-      "wins": 74
+      "win_rate": "0.5851851851851851851851851852",
+      "wins": 79
     }
   },
   "source_sha256": {
     "forecasts": "0e2c095af95900f9f503fc6902c37cbf5b60e0e2e79f79baa1dbc11d0672a410",
-    "settlements": "d8a2d171816b12aaa56f97a71454635bf511aef2262928cb4a97618206289771"
+    "settlements": "5f8922daa998520c6be7bbfe215977d9e91fa228d230ee069a9efdbce8c08bb6"
   },
   "tie_rule": "gt_zero"
 }

@@ -1,10 +1,10 @@
 {
   "active_n": 32,
-  "calls_bytes": 86161,
-  "calls_sha256": "c724a2dc24d85d9477b524ce0add4e70288aca03ca08849628c09064307fda89",
+  "calls_bytes": 87271,
+  "calls_sha256": "b06c3a6dcd3495b17bcab91bc78508918280fa69c2f6b3f45e2cc42d4fbe4bc9",
   "claim_n": 78,
   "disclosure": "Not financial advice.",
-  "exported_at_utc": "2026-12-31T22:25:30Z",
+  "exported_at_utc": "2027-01-01T03:15:58Z",
   "focus_tickers": [
     "GILD",
     "NVDA",
@@ -20,7 +20,8 @@
   "rules_version": "v2.1",
   "run_date": "2026-12-23",
   "run_id": "openweb-20261223-1400pt",
-  "settled_n": 0,
+  "settled_label": "2026-12-31 · Settled 19:15 PT (10:15 PM ET)",
+  "settled_n": 31,
   "t1_open_date": "2026-12-24",
   "t5_close_date": "2026-12-31",
   "void_n": 8
